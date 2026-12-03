@@ -1,0 +1,12 @@
+pais_cod,anio_quiebre,nota,fuente,aplica
+SVK,2016,Cambio de fuente (de MCR a NCZI); desde 2016 el volumen se mide en DDD y el valor en pagos efectivos,OECD Health Statistics 2025 Definitions Sources and Methods: Generic drug market (Slovak Republic),SI
+ESP,2014,Desde 2014 se incluyen las recetas de MUFACE ISFAS y MUGEJU,Idem (Spain),SI
+ITA,2011,Cambio de base de datos minorista: desde 2011 solo consumo reembolsado,Idem (Italy),SI
+ITA,2007,Cambio de bases de datos hospitalarias (no afecta la serie comunitaria; se registra por completitud),Idem (Italy),NO
+DEU,2004,Ley GMG: los medicamentos sin receta salen del reembolso; cambia la canasta,Idem (Germany),SI
+DEU,2018,Cambio de imputación contable: incluye parte de recetas de farmacias hospitalarias,Idem (Germany),SI
+IRL,2013,Se elimina el margen sobre el costo de ingredientes (S.I. No. 279 de 2013),Idem (Ireland),SI
+LUX,2010,Cambio de cálculo de la participación en valor (monto neto en vez de bruto),Idem (Luxembourg),SI
+LUX,2021,Desde 2021 incluye medicamentos de entrega hospitalaria para consumo ambulatorio,Idem (Luxembourg),SI
+CHE,2016,Se excluye la categoría ATC K; quiebre en todas las categorías,Idem (Switzerland),SI
+FRA,2009,Desde 2009 incluye el tarif forfaitaire de responsabilité (anterior a la serie comunitaria usada desde 2010),Idem (France),NO

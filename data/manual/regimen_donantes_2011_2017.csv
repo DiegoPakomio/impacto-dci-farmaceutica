@@ -1,0 +1,16 @@
+pais_cod,sustitucion_2011_vogler,sustitucion_2017_oms,inn_2011_vogler,inn_2017_oms,cambio_2011_2017,donante_pieza_c,nota
+AUT,no permitida,no permitida,no permitida,no permitida,NO,SI,
+BEL,no permitida,indicativa (obligatoria en antibióticos y antimicóticos),indicativa,indicativa,SI,NO,La OMS 2018 agrega que en recetas por DCI se dispensa obligatoriamente la alternativa más barata
+CZE,indicativa,indicativa,indicativa,indicativa,NO,SI,
+DEU,obligatoria,obligatoria,indicativa,indicativa,NO,SI,
+DNK,obligatoria,obligatoria,no permitida,no permitida,NO,SI,
+FIN,obligatoria,obligatoria,indicativa,indicativa,NO,SI,
+GBR,no permitida,no permitida,indicativa,indicativa,NO,SI,
+IRL,no permitida,indicativa,indicativa,indicativa,SI,NO,La sustitución pasa de no permitida a permitida
+LUX,no permitida,no permitida,indicativa,indicativa,NO,SI,
+NLD,indicativa,indicativa,indicativa,indicativa,NO,SI,
+NOR,indicativa,indicativa,indicativa,indicativa,NO,SI,
+SVN,indicativa,indicativa,indicativa,indicativa,NO,SI,
+SWE,obligatoria,obligatoria,no permitida,no permitida,NO,SI,
+CHE,sin dato,indicativa,sin dato,indicativa,sin dato,NO,No está en Vogler 2012: no se puede verificar que su régimen no cambió (además tiene quiebre de serie en 2016)
+TUR,sin dato,indicativa,sin dato,indicativa,sin dato,NO,No está en Vogler 2012: no se puede verificar que su régimen no cambió

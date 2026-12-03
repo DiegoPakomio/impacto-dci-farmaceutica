@@ -1,0 +1,821 @@
+"anio","mercado","atc","atc_nombre","valor","unit_mult"
+2000,"_Z","_O","Products not elsewhere classified",49390.7,6
+2000,"_Z","_T","Total",433241.5,6
+2000,"_Z","A","Alimentary tract and metabolism",82398.5,6
+2000,"_Z","A02A","Antacids",5694,6
+2000,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",9367.3,6
+2000,"_Z","A10","Drugs used in diabetes",3605.1,6
+2000,"_Z","B","Blood and blood forming organs",7165.1,6
+2000,"_Z","C","Cardiovascular system",44380.4,6
+2000,"_Z","C01A","Cardiac glycosides",124.5,6
+2000,"_Z","C01B","Antiarrhythmics, Class I and III",655.7,6
+2000,"_Z","C02","Antihypertensives",276.7,6
+2000,"_Z","C03","Diuretics",1481.1,6
+2000,"_Z","C07","Beta blocking agents",2959,6
+2000,"_Z","C08","Calcium channel blockers",7036.7,6
+2000,"_Z","C09","Agents acting on the Renin-Angiotensin system",11039.5,6
+2000,"_Z","C10","Lipid modifying agents",10828.1,6
+2000,"_Z","G","Genito urinary system and sex hormones",46872.9,6
+2000,"_Z","G03","Sex hormones and modulators of the genital system",34793.5,6
+2000,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",7867.9,6
+2000,"_Z","J","Antiinfectives for systemic use",32178.4,6
+2000,"_Z","J01","Antibacterials for systemic use",25974.7,6
+2000,"_Z","M","Musculo-skeletal system",35978.8,6
+2000,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",19708.3,6
+2000,"_Z","N","Nervous system",74434.9,6
+2000,"_Z","N02","Analgesics",33347.9,6
+2000,"_Z","N05B","Anxiolytics",5953.1,6
+2000,"_Z","N05C","Hypnotics and sedatives",3177.4,6
+2000,"_Z","N06A","Antidepressants",14500.8,6
+2000,"_Z","R","Respiratory system",52573.9,6
+2000,"_Z","R03","Drugs for obstructive airway diseases",10082.5,6
+2001,"_Z","_O","Products not elsewhere classified",30244.7,6
+2001,"_Z","_T","Total",469837.5,6
+2001,"_Z","A","Alimentary tract and metabolism",84535,6
+2001,"_Z","A02A","Antacids",3413.7,6
+2001,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",6039.4,6
+2001,"_Z","A10","Drugs used in diabetes",2998.4,6
+2001,"_Z","B","Blood and blood forming organs",8438.6,6
+2001,"_Z","C","Cardiovascular system",48132.6,6
+2001,"_Z","C01A","Cardiac glycosides",64.9,6
+2001,"_Z","C01B","Antiarrhythmics, Class I and III",493.9,6
+2001,"_Z","C02","Antihypertensives",259.1,6
+2001,"_Z","C03","Diuretics",1014.8,6
+2001,"_Z","C07","Beta blocking agents",2324.6,6
+2001,"_Z","C08","Calcium channel blockers",4974.5,6
+2001,"_Z","C09","Agents acting on the Renin-Angiotensin system",8889.7,6
+2001,"_Z","C10","Lipid modifying agents",8221.1,6
+2001,"_Z","G","Genito urinary system and sex hormones",53394.5,6
+2001,"_Z","G03","Sex hormones and modulators of the genital system",27463.3,6
+2001,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",9682.3,6
+2001,"_Z","J","Antiinfectives for systemic use",38962,6
+2001,"_Z","J01","Antibacterials for systemic use",19302.4,6
+2001,"_Z","M","Musculo-skeletal system",43507.2,6
+2001,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",14410,6
+2001,"_Z","N","Nervous system",88877.8,6
+2001,"_Z","N02","Analgesics",22456.9,6
+2001,"_Z","N05B","Anxiolytics",4143.1,6
+2001,"_Z","N05C","Hypnotics and sedatives",2251.3,6
+2001,"_Z","N06A","Antidepressants",11060.4,6
+2001,"_Z","R","Respiratory system",64062.7,6
+2001,"_Z","R03","Drugs for obstructive airway diseases",7763.9,6
+2002,"_Z","_O","Products not elsewhere classified",34205.9,6
+2002,"_Z","_T","Total",503252.7,6
+2002,"_Z","A","Alimentary tract and metabolism",92329.9,6
+2002,"_Z","A02A","Antacids",5907.3,6
+2002,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",9026.4,6
+2002,"_Z","A10","Drugs used in diabetes",4277.7,6
+2002,"_Z","B","Blood and blood forming organs",9313.6,6
+2002,"_Z","C","Cardiovascular system",52343.2,6
+2002,"_Z","C01A","Cardiac glycosides",104.1,6
+2002,"_Z","C01B","Antiarrhythmics, Class I and III",699.4,6
+2002,"_Z","C02","Antihypertensives",384.1,6
+2002,"_Z","C03","Diuretics",1486,6
+2002,"_Z","C07","Beta blocking agents",3344.4,6
+2002,"_Z","C08","Calcium channel blockers",7149.2,6
+2002,"_Z","C09","Agents acting on the Renin-Angiotensin system",12740,6
+2002,"_Z","C10","Lipid modifying agents",11738.3,6
+2002,"_Z","G","Genito urinary system and sex hormones",57681.8,6
+2002,"_Z","G03","Sex hormones and modulators of the genital system",39054.4,6
+2002,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",10378.8,6
+2002,"_Z","J","Antiinfectives for systemic use",38231.1,6
+2002,"_Z","J01","Antibacterials for systemic use",27969.4,6
+2002,"_Z","M","Musculo-skeletal system",47463.5,6
+2002,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",20853.4,6
+2002,"_Z","N","Nervous system",97394.9,6
+2002,"_Z","N02","Analgesics",35996.3,6
+2002,"_Z","N05B","Anxiolytics",6086.7,6
+2002,"_Z","N05C","Hypnotics and sedatives",3270.1,6
+2002,"_Z","N06A","Antidepressants",15773,6
+2002,"_Z","R","Respiratory system",63909.8,6
+2002,"_Z","R03","Drugs for obstructive airway diseases",11103.7,6
+2003,"_Z","_O","Products not elsewhere classified",36161.7,6
+2003,"_Z","_T","Total",533087.4,6
+2003,"_Z","A","Alimentary tract and metabolism",97983.7,6
+2003,"_Z","A02A","Antacids",4195.2,6
+2003,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",6789.5,6
+2003,"_Z","A10","Drugs used in diabetes",3693,6
+2003,"_Z","B","Blood and blood forming organs",10128,6
+2003,"_Z","C","Cardiovascular system",56541.5,6
+2003,"_Z","C01A","Cardiac glycosides",64.3,6
+2003,"_Z","C01B","Antiarrhythmics, Class I and III",528.8,6
+2003,"_Z","C02","Antihypertensives",323.4,6
+2003,"_Z","C03","Diuretics",1088.4,6
+2003,"_Z","C07","Beta blocking agents",2682.7,6
+2003,"_Z","C08","Calcium channel blockers",4891.2,6
+2003,"_Z","C09","Agents acting on the Renin-Angiotensin system",10425.6,6
+2003,"_Z","C10","Lipid modifying agents",8853.9,6
+2003,"_Z","G","Genito urinary system and sex hormones",57027.4,6
+2003,"_Z","G03","Sex hormones and modulators of the genital system",29168.1,6
+2003,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",10892.5,6
+2003,"_Z","J","Antiinfectives for systemic use",40141,6
+2003,"_Z","J01","Antibacterials for systemic use",18498.5,6
+2003,"_Z","M","Musculo-skeletal system",51351,6
+2003,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",15331,6
+2003,"_Z","N","Nervous system",104379.8,6
+2003,"_Z","N02","Analgesics",24326.2,6
+2003,"_Z","N05B","Anxiolytics",4348.6,6
+2003,"_Z","N05C","Hypnotics and sedatives",2310.6,6
+2003,"_Z","N06A","Antidepressants",11999.6,6
+2003,"_Z","R","Respiratory system",68480.9,6
+2003,"_Z","R03","Drugs for obstructive airway diseases",7957.9,6
+2004,"_Z","_O","Products not elsewhere classified",41082,6
+2004,"_Z","_T","Total",579454.9,6
+2004,"_Z","A","Alimentary tract and metabolism",103041,6
+2004,"_Z","A02A","Antacids",7275.8,6
+2004,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",10224.9,6
+2004,"_Z","A10","Drugs used in diabetes",5267,6
+2004,"_Z","B","Blood and blood forming organs",11021.1,6
+2004,"_Z","C","Cardiovascular system",59495.7,6
+2004,"_Z","C01A","Cardiac glycosides",102.8,6
+2004,"_Z","C01B","Antiarrhythmics, Class I and III",748.7,6
+2004,"_Z","C02","Antihypertensives",478.9,6
+2004,"_Z","C03","Diuretics",1602.8,6
+2004,"_Z","C07","Beta blocking agents",3863.5,6
+2004,"_Z","C08","Calcium channel blockers",7044,6
+2004,"_Z","C09","Agents acting on the Renin-Angiotensin system",14956.8,6
+2004,"_Z","C10","Lipid modifying agents",12692.2,6
+2004,"_Z","G","Genito urinary system and sex hormones",58936.4,6
+2004,"_Z","G03","Sex hormones and modulators of the genital system",41480.8,6
+2004,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",12086.9,6
+2004,"_Z","J","Antiinfectives for systemic use",44605,6
+2004,"_Z","J01","Antibacterials for systemic use",26881.3,6
+2004,"_Z","M","Musculo-skeletal system",55657.7,6
+2004,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",22253.9,6
+2004,"_Z","N","Nervous system",111196.2,6
+2004,"_Z","N02","Analgesics",39198.3,6
+2004,"_Z","N05B","Anxiolytics",6368.3,6
+2004,"_Z","N05C","Hypnotics and sedatives",3375.3,6
+2004,"_Z","N06A","Antidepressants",17102.9,6
+2004,"_Z","R","Respiratory system",82333,6
+2004,"_Z","R03","Drugs for obstructive airway diseases",11426.8,6
+2005,"_Z","_O","Products not elsewhere classified",78342.3,6
+2005,"_Z","_T","Total",615347.2,6
+2005,"_Z","A","Alimentary tract and metabolism",115194.1,6
+2005,"_Z","A02A","Antacids",6063.5,6
+2005,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",12684.7,6
+2005,"_Z","A10","Drugs used in diabetes",7335.6,6
+2005,"_Z","B","Blood and blood forming organs",10627.3,6
+2005,"_Z","C","Cardiovascular system",58177.3,6
+2005,"_Z","C01A","Cardiac glycosides",83.4,6
+2005,"_Z","C01B","Antiarrhythmics, Class I and III",750.1,6
+2005,"_Z","C02","Antihypertensives",1609.2,6
+2005,"_Z","C03","Diuretics",1730.1,6
+2005,"_Z","C07","Beta blocking agents",4817.9,6
+2005,"_Z","C08","Calcium channel blockers",5238.1,6
+2005,"_Z","C09","Agents acting on the Renin-Angiotensin system",17590.8,6
+2005,"_Z","C10","Lipid modifying agents",12658.8,6
+2005,"_Z","G","Genito urinary system and sex hormones",57444.2,6
+2005,"_Z","G03","Sex hormones and modulators of the genital system",33027.1,6
+2005,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",11265.4,6
+2005,"_Z","J","Antiinfectives for systemic use",42216.4,6
+2005,"_Z","J01","Antibacterials for systemic use",29253,6
+2005,"_Z","M","Musculo-skeletal system",51266.1,6
+2005,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",23625.5,6
+2005,"_Z","N","Nervous system",110215.2,6
+2005,"_Z","N02","Analgesics",35407.2,6
+2005,"_Z","N05B","Anxiolytics",5347.3,6
+2005,"_Z","N05C","Hypnotics and sedatives",2967.4,6
+2005,"_Z","N06A","Antidepressants",19661.9,6
+2005,"_Z","R","Respiratory system",80598.9,6
+2005,"_Z","R03","Drugs for obstructive airway diseases",12726.2,6
+2006,"_Z","_O","Products not elsewhere classified",89440.6,6
+2006,"_Z","_T","Total",638904.8,6
+2006,"_Z","A","Alimentary tract and metabolism",115542.3,6
+2006,"_Z","A02A","Antacids",5497.8,6
+2006,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",12056.7,6
+2006,"_Z","A10","Drugs used in diabetes",9280.1,6
+2006,"_Z","B","Blood and blood forming organs",12201,6
+2006,"_Z","C","Cardiovascular system",58712.1,6
+2006,"_Z","C01A","Cardiac glycosides",61.1,6
+2006,"_Z","C01B","Antiarrhythmics, Class I and III",768.7,6
+2006,"_Z","C02","Antihypertensives",1593.9,6
+2006,"_Z","C03","Diuretics",1621.3,6
+2006,"_Z","C07","Beta blocking agents",5206,6
+2006,"_Z","C08","Calcium channel blockers",4897,6
+2006,"_Z","C09","Agents acting on the Renin-Angiotensin system",18367.6,6
+2006,"_Z","C10","Lipid modifying agents",11167.1,6
+2006,"_Z","G","Genito urinary system and sex hormones",63155.4,6
+2006,"_Z","G03","Sex hormones and modulators of the genital system",37309.2,6
+2006,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",11767,6
+2006,"_Z","J","Antiinfectives for systemic use",41296.9,6
+2006,"_Z","J01","Antibacterials for systemic use",26142.4,6
+2006,"_Z","M","Musculo-skeletal system",51038.5,6
+2006,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",23108.2,6
+2006,"_Z","N","Nervous system",117812.5,6
+2006,"_Z","N02","Analgesics",34662.9,6
+2006,"_Z","N05B","Anxiolytics",5681.2,6
+2006,"_Z","N05C","Hypnotics and sedatives",3054.9,6
+2006,"_Z","N06A","Antidepressants",21019.6,6
+2006,"_Z","R","Respiratory system",77938.7,6
+2006,"_Z","R03","Drugs for obstructive airway diseases",12523.1,6
+2007,"_Z","_O","Products not elsewhere classified",107759.8,6
+2007,"_Z","_T","Total",688224.5,6
+2007,"_Z","A","Alimentary tract and metabolism",119880.6,6
+2007,"_Z","A02A","Antacids",6159.6,6
+2007,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",9772.5,6
+2007,"_Z","A10","Drugs used in diabetes",9413.1,6
+2007,"_Z","B","Blood and blood forming organs",13045,6
+2007,"_Z","C","Cardiovascular system",55635.5,6
+2007,"_Z","C01A","Cardiac glycosides",44,6
+2007,"_Z","C01B","Antiarrhythmics, Class I and III",701.9,6
+2007,"_Z","C02","Antihypertensives",1463.5,6
+2007,"_Z","C03","Diuretics",1458.4,6
+2007,"_Z","C07","Beta blocking agents",5238.8,6
+2007,"_Z","C08","Calcium channel blockers",4311.9,6
+2007,"_Z","C09","Agents acting on the Renin-Angiotensin system",17019.2,6
+2007,"_Z","C10","Lipid modifying agents",9732.8,6
+2007,"_Z","G","Genito urinary system and sex hormones",61893.2,6
+2007,"_Z","G03","Sex hormones and modulators of the genital system",33872.2,6
+2007,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",12556.8,6
+2007,"_Z","J","Antiinfectives for systemic use",46942.6,6
+2007,"_Z","J01","Antibacterials for systemic use",27564.1,6
+2007,"_Z","M","Musculo-skeletal system",54672.2,6
+2007,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",24024.3,6
+2007,"_Z","N","Nervous system",128816.2,6
+2007,"_Z","N02","Analgesics",39580.9,6
+2007,"_Z","N05B","Anxiolytics",5823.3,6
+2007,"_Z","N05C","Hypnotics and sedatives",3265.3,6
+2007,"_Z","N06A","Antidepressants",20969.2,6
+2007,"_Z","R","Respiratory system",87022.6,6
+2007,"_Z","R03","Drugs for obstructive airway diseases",12117.8,6
+2008,"_Z","_O","Products not elsewhere classified",125847.1,6
+2008,"_Z","_T","Total",782789.9,6
+2008,"_Z","A","Alimentary tract and metabolism",135124.9,6
+2008,"_Z","A02A","Antacids",6734.6,6
+2008,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",11135.2,6
+2008,"_Z","A10","Drugs used in diabetes",11115.7,6
+2008,"_Z","B","Blood and blood forming organs",15720.3,6
+2008,"_Z","C","Cardiovascular system",62857.3,6
+2008,"_Z","C01A","Cardiac glycosides",41,6
+2008,"_Z","C01B","Antiarrhythmics, Class I and III",806.1,6
+2008,"_Z","C02","Antihypertensives",1614.3,6
+2008,"_Z","C03","Diuretics",1624.1,6
+2008,"_Z","C07","Beta blocking agents",6916.7,6
+2008,"_Z","C08","Calcium channel blockers",4353.9,6
+2008,"_Z","C09","Agents acting on the Renin-Angiotensin system",19641.3,6
+2008,"_Z","C10","Lipid modifying agents",10708.9,6
+2008,"_Z","G","Genito urinary system and sex hormones",79002.9,6
+2008,"_Z","G03","Sex hormones and modulators of the genital system",43354.9,6
+2008,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",14462.6,6
+2008,"_Z","J","Antiinfectives for systemic use",48717.7,6
+2008,"_Z","J01","Antibacterials for systemic use",27230.2,6
+2008,"_Z","M","Musculo-skeletal system",60500.1,6
+2008,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",26140.7,6
+2008,"_Z","N","Nervous system",149552.7,6
+2008,"_Z","N02","Analgesics",44454.6,6
+2008,"_Z","N05B","Anxiolytics",6052.6,6
+2008,"_Z","N05C","Hypnotics and sedatives",3090.2,6
+2008,"_Z","N06A","Antidepressants",23710.9,6
+2008,"_Z","R","Respiratory system",91004.3,6
+2008,"_Z","R03","Drugs for obstructive airway diseases",13440.8,6
+2009,"_Z","_O","Products not elsewhere classified",143590.5,6
+2009,"_Z","_T","Total",841684.3,6
+2009,"_Z","A","Alimentary tract and metabolism",143304.8,6
+2009,"_Z","A02A","Antacids",6809.9,6
+2009,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",11112.1,6
+2009,"_Z","A10","Drugs used in diabetes",11941,6
+2009,"_Z","B","Blood and blood forming organs",16532.4,6
+2009,"_Z","C","Cardiovascular system",68117.4,6
+2009,"_Z","C01A","Cardiac glycosides",48.9,6
+2009,"_Z","C01B","Antiarrhythmics, Class I and III",970.5,6
+2009,"_Z","C02","Antihypertensives",1649,6
+2009,"_Z","C03","Diuretics",1719,6
+2009,"_Z","C07","Beta blocking agents",7263.1,6
+2009,"_Z","C08","Calcium channel blockers",4659.5,6
+2009,"_Z","C09","Agents acting on the Renin-Angiotensin system",19870.8,6
+2009,"_Z","C10","Lipid modifying agents",11797.6,6
+2009,"_Z","G","Genito urinary system and sex hormones",83769.9,6
+2009,"_Z","G03","Sex hormones and modulators of the genital system",44286.3,6
+2009,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",15831.7,6
+2009,"_Z","J","Antiinfectives for systemic use",54367.5,6
+2009,"_Z","J01","Antibacterials for systemic use",27413.7,6
+2009,"_Z","M","Musculo-skeletal system",63552.6,6
+2009,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",27046.2,6
+2009,"_Z","N","Nervous system",154546.4,6
+2009,"_Z","N02","Analgesics",44437.7,6
+2009,"_Z","N05B","Anxiolytics",5889.3,6
+2009,"_Z","N05C","Hypnotics and sedatives",3275.2,6
+2009,"_Z","N06A","Antidepressants",24027.5,6
+2009,"_Z","R","Respiratory system",98071.1,6
+2009,"_Z","R03","Drugs for obstructive airway diseases",14529.2,6
+2010,"_Z","_O","Products not elsewhere classified",95614.1,6
+2010,"_Z","_T","Total",826115.8,6
+2010,"_Z","A","Alimentary tract and metabolism",151311.4,6
+2010,"_Z","A02A","Antacids",8337.3,6
+2010,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",16183.9,6
+2010,"_Z","A10","Drugs used in diabetes",21597.9,6
+2010,"_Z","B","Blood and blood forming organs",19663.6,6
+2010,"_Z","C","Cardiovascular system",74875.9,6
+2010,"_Z","C01A","Cardiac glycosides",49,6
+2010,"_Z","C01B","Antiarrhythmics, Class I and III",1169.2,6
+2010,"_Z","C02","Antihypertensives",1699.3,6
+2010,"_Z","C03","Diuretics",1770.5,6
+2010,"_Z","C07","Beta blocking agents",8640.2,6
+2010,"_Z","C08","Calcium channel blockers",4975.3,6
+2010,"_Z","C09","Agents acting on the Renin-Angiotensin system",28108.5,6
+2010,"_Z","C10","Lipid modifying agents",19420.8,6
+2010,"_Z","G","Genito urinary system and sex hormones",81496.5,6
+2010,"_Z","G03","Sex hormones and modulators of the genital system",64724.6,6
+2010,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",12798,6
+2010,"_Z","J","Antiinfectives for systemic use",58760.8,6
+2010,"_Z","J01","Antibacterials for systemic use",38463.8,6
+2010,"_Z","M","Musculo-skeletal system",68438.5,6
+2010,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",35363.2,6
+2010,"_Z","N","Nervous system",154950.4,6
+2010,"_Z","N02","Analgesics",54002.2,6
+2010,"_Z","N05B","Anxiolytics",8596,6
+2010,"_Z","N05C","Hypnotics and sedatives",3361.7,6
+2010,"_Z","N06A","Antidepressants",31955.1,6
+2010,"_Z","R","Respiratory system",108206.7,6
+2010,"_Z","R03","Drugs for obstructive airway diseases",15206.7,6
+2011,"_Z","_O","Products not elsewhere classified",166797.1,6
+2011,"_Z","_T","Total",1179279,6
+2011,"_Z","A","Alimentary tract and metabolism",184612.6,6
+2011,"_Z","A02A","Antacids",9337.8,6
+2011,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",21124.4,6
+2011,"_Z","A10","Drugs used in diabetes",34618.4,6
+2011,"_Z","B","Blood and blood forming organs",55202.5,6
+2011,"_Z","C","Cardiovascular system",91532.1,6
+2011,"_Z","C01A","Cardiac glycosides",91.5,6
+2011,"_Z","C01B","Antiarrhythmics, Class I and III",1341.3,6
+2011,"_Z","C02","Antihypertensives",2317.9,6
+2011,"_Z","C03","Diuretics",2756,6
+2011,"_Z","C07","Beta blocking agents",10586.3,6
+2011,"_Z","C08","Calcium channel blockers",5881.7,6
+2011,"_Z","C09","Agents acting on the Renin-Angiotensin system",32614.1,6
+2011,"_Z","C10","Lipid modifying agents",25005.3,6
+2011,"_Z","G","Genito urinary system and sex hormones",111351.6,6
+2011,"_Z","G03","Sex hormones and modulators of the genital system",80168.5,6
+2011,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",18495.4,6
+2011,"_Z","J","Antiinfectives for systemic use",177900.9,6
+2011,"_Z","J01","Antibacterials for systemic use",60319.9,6
+2011,"_Z","M","Musculo-skeletal system",61502,6
+2011,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",47430.8,6
+2011,"_Z","N","Nervous system",187215,6
+2011,"_Z","N02","Analgesics",58995.7,6
+2011,"_Z","N05B","Anxiolytics",9773,6
+2011,"_Z","N05C","Hypnotics and sedatives",5170.6,6
+2011,"_Z","N06A","Antidepressants",25714.6,6
+2011,"_Z","R","Respiratory system",124669.7,6
+2011,"_Z","R03","Drugs for obstructive airway diseases",26263.5,6
+2012,"_Z","_O","Products not elsewhere classified",169953.3,6
+2012,"_Z","_T","Total",1248234.6,6
+2012,"_Z","A","Alimentary tract and metabolism",203569.3,6
+2012,"_Z","A02A","Antacids",9204.3,6
+2012,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",22320.2,6
+2012,"_Z","A10","Drugs used in diabetes",41736.2,6
+2012,"_Z","B","Blood and blood forming organs",66082.9,6
+2012,"_Z","C","Cardiovascular system",100837.7,6
+2012,"_Z","C01A","Cardiac glycosides",185.5,6
+2012,"_Z","C01B","Antiarrhythmics, Class I and III",1457.1,6
+2012,"_Z","C02","Antihypertensives",2551.3,6
+2012,"_Z","C03","Diuretics",3547.9,6
+2012,"_Z","C07","Beta blocking agents",11971.2,6
+2012,"_Z","C08","Calcium channel blockers",5913.9,6
+2012,"_Z","C09","Agents acting on the Renin-Angiotensin system",35202.9,6
+2012,"_Z","C10","Lipid modifying agents",27634.2,6
+2012,"_Z","G","Genito urinary system and sex hormones",122348.3,6
+2012,"_Z","G03","Sex hormones and modulators of the genital system",87798.2,6
+2012,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",27115.2,6
+2012,"_Z","J","Antiinfectives for systemic use",132266.7,6
+2012,"_Z","J01","Antibacterials for systemic use",67944,6
+2012,"_Z","M","Musculo-skeletal system",86133.7,6
+2012,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",50640.7,6
+2012,"_Z","N","Nervous system",205981.7,6
+2012,"_Z","N02","Analgesics",64056.5,6
+2012,"_Z","N05B","Anxiolytics",10633.1,6
+2012,"_Z","N05C","Hypnotics and sedatives",5909.7,6
+2012,"_Z","N06A","Antidepressants",28119.5,6
+2012,"_Z","R","Respiratory system",133945.9,6
+2012,"_Z","R03","Drugs for obstructive airway diseases",29207.1,6
+2013,"_Z","_O","Products not elsewhere classified",235364.6,6
+2013,"_Z","_T","Total",1446986.6,6
+2013,"_Z","A","Alimentary tract and metabolism",220594,6
+2013,"_Z","A02A","Antacids",9763.4,6
+2013,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",24042.2,6
+2013,"_Z","A10","Drugs used in diabetes",50330.5,6
+2013,"_Z","B","Blood and blood forming organs",75138.6,6
+2013,"_Z","C","Cardiovascular system",105559,6
+2013,"_Z","C01A","Cardiac glycosides",136,6
+2013,"_Z","C01B","Antiarrhythmics, Class I and III",1625.7,6
+2013,"_Z","C02","Antihypertensives",2861.8,6
+2013,"_Z","C03","Diuretics",3467.2,6
+2013,"_Z","C07","Beta blocking agents",12752.7,6
+2013,"_Z","C08","Calcium channel blockers",5672.3,6
+2013,"_Z","C09","Agents acting on the Renin-Angiotensin system",36639.5,6
+2013,"_Z","C10","Lipid modifying agents",30013.4,6
+2013,"_Z","G","Genito urinary system and sex hormones",134181.4,6
+2013,"_Z","G03","Sex hormones and modulators of the genital system",95808.5,6
+2013,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",23741.8,6
+2013,"_Z","J","Antiinfectives for systemic use",209955.4,6
+2013,"_Z","J01","Antibacterials for systemic use",70741,6
+2013,"_Z","M","Musculo-skeletal system",87138.2,6
+2013,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",54075.4,6
+2013,"_Z","N","Nervous system",214727.7,6
+2013,"_Z","N02","Analgesics",63983.2,6
+2013,"_Z","N05B","Anxiolytics",11038.7,6
+2013,"_Z","N05C","Hypnotics and sedatives",7153.9,6
+2013,"_Z","N06A","Antidepressants",30007.6,6
+2013,"_Z","R","Respiratory system",140586,6
+2013,"_Z","R03","Drugs for obstructive airway diseases",30901.9,6
+2014,"_Z","_O","Products not elsewhere classified",218422.5,6
+2014,"_Z","_T","Total",1546451.1,6
+2014,"_Z","A","Alimentary tract and metabolism",260015,6
+2014,"_Z","A02A","Antacids",10396.9,6
+2014,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",26581.9,6
+2014,"_Z","A10","Drugs used in diabetes",66175.6,6
+2014,"_Z","B","Blood and blood forming organs",68583.3,6
+2014,"_Z","C","Cardiovascular system",124399.3,6
+2014,"_Z","C01A","Cardiac glycosides",247.9,6
+2014,"_Z","C01B","Antiarrhythmics, Class I and III",1688.5,6
+2014,"_Z","C02","Antihypertensives",3129,6
+2014,"_Z","C03","Diuretics",4497.4,6
+2014,"_Z","C07","Beta blocking agents",15358.9,6
+2014,"_Z","C08","Calcium channel blockers",6613,6
+2014,"_Z","C09","Agents acting on the Renin-Angiotensin system",44854.1,6
+2014,"_Z","C10","Lipid modifying agents",33677,6
+2014,"_Z","G","Genito urinary system and sex hormones",145380,6
+2014,"_Z","G03","Sex hormones and modulators of the genital system",102222,6
+2014,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",38190.1,6
+2014,"_Z","J","Antiinfectives for systemic use",180250.2,6
+2014,"_Z","J01","Antibacterials for systemic use",72295.7,6
+2014,"_Z","M","Musculo-skeletal system",107902.8,6
+2014,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",57880.5,6
+2014,"_Z","N","Nervous system",249601.3,6
+2014,"_Z","N02","Analgesics",66475.8,6
+2014,"_Z","N05B","Anxiolytics",11744.7,6
+2014,"_Z","N05C","Hypnotics and sedatives",8655.6,6
+2014,"_Z","N06A","Antidepressants",48805.4,6
+2014,"_Z","R","Respiratory system",153706.6,6
+2014,"_Z","R03","Drugs for obstructive airway diseases",37615.6,6
+2015,"_Z","_O","Products not elsewhere classified",241259,6
+2015,"_Z","_T","Total",1823693.1,6
+2015,"_Z","A","Alimentary tract and metabolism",317777.7,6
+2015,"_Z","A02A","Antacids",11322.5,6
+2015,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",30504,6
+2015,"_Z","A10","Drugs used in diabetes",87238.4,6
+2015,"_Z","B","Blood and blood forming organs",92673.7,6
+2015,"_Z","C","Cardiovascular system",138496.2,6
+2015,"_Z","C01A","Cardiac glycosides",173.5,6
+2015,"_Z","C01B","Antiarrhythmics, Class I and III",1679.1,6
+2015,"_Z","C02","Antihypertensives",3557.7,6
+2015,"_Z","C03","Diuretics",6793.5,6
+2015,"_Z","C07","Beta blocking agents",16311,6
+2015,"_Z","C08","Calcium channel blockers",6710.2,6
+2015,"_Z","C09","Agents acting on the Renin-Angiotensin system",49040.7,6
+2015,"_Z","C10","Lipid modifying agents",39621.5,6
+2015,"_Z","G","Genito urinary system and sex hormones",165236.3,6
+2015,"_Z","G03","Sex hormones and modulators of the genital system",117332.5,6
+2015,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",43736.2,6
+2015,"_Z","J","Antiinfectives for systemic use",241797.7,6
+2015,"_Z","J01","Antibacterials for systemic use",79384.9,6
+2015,"_Z","M","Musculo-skeletal system",123321.4,6
+2015,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",65023.8,6
+2015,"_Z","N","Nervous system",283661.8,6
+2015,"_Z","N02","Analgesics",75558.7,6
+2015,"_Z","N05B","Anxiolytics",12721.9,6
+2015,"_Z","N05C","Hypnotics and sedatives",9241.4,6
+2015,"_Z","N06A","Antidepressants",56272,6
+2015,"_Z","R","Respiratory system",175733,6
+2015,"_Z","R03","Drugs for obstructive airway diseases",46814.6,6
+2016,"_Z","_O","Products not elsewhere classified",272690.5,6
+2016,"_Z","_T","Total",2023878.4,6
+2016,"_Z","A","Alimentary tract and metabolism",361148.7,6
+2016,"_Z","A02A","Antacids",11264.6,6
+2016,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",27671.1,6
+2016,"_Z","A10","Drugs used in diabetes",96716.5,6
+2016,"_Z","B","Blood and blood forming organs",99840,6
+2016,"_Z","C","Cardiovascular system",152031.5,6
+2016,"_Z","C01A","Cardiac glycosides",335.1,6
+2016,"_Z","C01B","Antiarrhythmics, Class I and III",2214.9,6
+2016,"_Z","C02","Antihypertensives",4456.9,6
+2016,"_Z","C03","Diuretics",6034.4,6
+2016,"_Z","C07","Beta blocking agents",19105.1,6
+2016,"_Z","C08","Calcium channel blockers",6996.6,6
+2016,"_Z","C09","Agents acting on the Renin-Angiotensin system",54643.5,6
+2016,"_Z","C10","Lipid modifying agents",42911.6,6
+2016,"_Z","G","Genito urinary system and sex hormones",191680.8,6
+2016,"_Z","G03","Sex hormones and modulators of the genital system",139368.4,6
+2016,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",50996.5,6
+2016,"_Z","J","Antiinfectives for systemic use",281371,6
+2016,"_Z","J01","Antibacterials for systemic use",83434.7,6
+2016,"_Z","M","Musculo-skeletal system",120374.3,6
+2016,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",61219.5,6
+2016,"_Z","N","Nervous system",303392,6
+2016,"_Z","N02","Analgesics",85860.4,6
+2016,"_Z","N05B","Anxiolytics",13974.1,6
+2016,"_Z","N05C","Hypnotics and sedatives",10849.8,6
+2016,"_Z","N06A","Antidepressants",60183.9,6
+2016,"_Z","R","Respiratory system",190353.2,6
+2016,"_Z","R03","Drugs for obstructive airway diseases",52879.3,6
+2017,"_Z","_O","Products not elsewhere classified",326087.2,6
+2017,"_Z","_T","Total",2067820.4,6
+2017,"_Z","A","Alimentary tract and metabolism",385291.1,6
+2017,"_Z","A02A","Antacids",11617,6
+2017,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",31943,6
+2017,"_Z","A10","Drugs used in diabetes",111563.3,6
+2017,"_Z","B","Blood and blood forming organs",93218.1,6
+2017,"_Z","C","Cardiovascular system",146723.5,6
+2017,"_Z","C01A","Cardiac glycosides",198.3,6
+2017,"_Z","C01B","Antiarrhythmics, Class I and III",2149.5,6
+2017,"_Z","C02","Antihypertensives",4932.3,6
+2017,"_Z","C03","Diuretics",5534.7,6
+2017,"_Z","C07","Beta blocking agents",18779.6,6
+2017,"_Z","C08","Calcium channel blockers",8473.5,6
+2017,"_Z","C09","Agents acting on the Renin-Angiotensin system",55530.1,6
+2017,"_Z","C10","Lipid modifying agents",35776.7,6
+2017,"_Z","G","Genito urinary system and sex hormones",178137.8,6
+2017,"_Z","G03","Sex hormones and modulators of the genital system",124650.7,6
+2017,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",55462.8,6
+2017,"_Z","J","Antiinfectives for systemic use",255295,6
+2017,"_Z","J01","Antibacterials for systemic use",79791.6,6
+2017,"_Z","M","Musculo-skeletal system",116144,6
+2017,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",57012.2,6
+2017,"_Z","N","Nervous system",310804,6
+2017,"_Z","N02","Analgesics",79662.9,6
+2017,"_Z","N05B","Anxiolytics",15592.8,6
+2017,"_Z","N05C","Hypnotics and sedatives",12193.6,6
+2017,"_Z","N06A","Antidepressants",62830.3,6
+2017,"_Z","R","Respiratory system",200656.9,6
+2017,"_Z","R03","Drugs for obstructive airway diseases",56041,6
+2018,"_Z","_O","Products not elsewhere classified",294324.2,6
+2018,"_Z","_T","Total",1961277.8,6
+2018,"_Z","A","Alimentary tract and metabolism",308336.6,6
+2018,"_Z","A02A","Antacids",11904.8,6
+2018,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",31370.4,6
+2018,"_Z","A10","Drugs used in diabetes",118401.1,6
+2018,"_Z","A10A","Insulins and analogues",46302.9,6
+2018,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",72098.2,6
+2018,"_Z","B","Blood and blood forming organs",118106.3,6
+2018,"_Z","C","Cardiovascular system",148050.1,6
+2018,"_Z","C01A","Cardiac glycosides",218.1,6
+2018,"_Z","C01B","Antiarrhythmics, Class I and III",2221.7,6
+2018,"_Z","C02","Antihypertensives",5744.1,6
+2018,"_Z","C03","Diuretics",6133.2,6
+2018,"_Z","C07","Beta blocking agents",19498.5,6
+2018,"_Z","C08","Calcium channel blockers",6711.8,6
+2018,"_Z","C09","Agents acting on the Renin-Angiotensin system",59853.6,6
+2018,"_Z","C10","Lipid modifying agents",36600.3,6
+2018,"_Z","G","Genito urinary system and sex hormones",173852.5,6
+2018,"_Z","G03","Sex hormones and modulators of the genital system",128624.4,6
+2018,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",50529,6
+2018,"_Z","J","Antiinfectives for systemic use",303664.4,6
+2018,"_Z","J01","Antibacterials for systemic use",80445.2,6
+2018,"_Z","M","Musculo-skeletal system",103749.6,6
+2018,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",81044.2,6
+2018,"_Z","N","Nervous system",292337.3,6
+2018,"_Z","N02","Analgesics",60498.6,6
+2018,"_Z","N05A","Antipsychotics",35274.2,6
+2018,"_Z","N05B","Anxiolytics",12905.5,6
+2018,"_Z","N05C","Hypnotics and sedatives",18552.1,6
+2018,"_Z","N06A","Antidepressants",64680.7,6
+2018,"_Z","N06D","Anti-dementia drugs",6133,6
+2018,"_Z","N07B","Drugs used in addictive disorders",1468,6
+2018,"_Z","R","Respiratory system",168327.8,6
+2018,"_Z","R03","Drugs for obstructive airway diseases",59138.2,6
+2019,"_Z","_O","Products not elsewhere classified",333585.3,6
+2019,"_Z","_T","Total",2082619.2,6
+2019,"_Z","A","Alimentary tract and metabolism",335365.6,6
+2019,"_Z","A02A","Antacids",12362.4,6
+2019,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",31399.2,6
+2019,"_Z","A10","Drugs used in diabetes",133891.5,6
+2019,"_Z","A10A","Insulins and analogues",52074,6
+2019,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",81817.6,6
+2019,"_Z","B","Blood and blood forming organs",120503.7,6
+2019,"_Z","C","Cardiovascular system",149510.4,6
+2019,"_Z","C01A","Cardiac glycosides",181.9,6
+2019,"_Z","C01B","Antiarrhythmics, Class I and III",2275.7,6
+2019,"_Z","C02","Antihypertensives",6026,6
+2019,"_Z","C03","Diuretics",6591.4,6
+2019,"_Z","C07","Beta blocking agents",20382.6,6
+2019,"_Z","C08","Calcium channel blockers",6901.7,6
+2019,"_Z","C09","Agents acting on the Renin-Angiotensin system",61737.3,6
+2019,"_Z","C10","Lipid modifying agents",34349.3,6
+2019,"_Z","G","Genito urinary system and sex hormones",180518.2,6
+2019,"_Z","G03","Sex hormones and modulators of the genital system",133625.4,6
+2019,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",56095.5,6
+2019,"_Z","J","Antiinfectives for systemic use",310699.4,6
+2019,"_Z","J01","Antibacterials for systemic use",78644.6,6
+2019,"_Z","M","Musculo-skeletal system",116042.8,6
+2019,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",83143.2,6
+2019,"_Z","N","Nervous system",303142.2,6
+2019,"_Z","N02","Analgesics",61357.6,6
+2019,"_Z","N05A","Antipsychotics",36434.4,6
+2019,"_Z","N05B","Anxiolytics",13969.8,6
+2019,"_Z","N05C","Hypnotics and sedatives",19183.2,6
+2019,"_Z","N06A","Antidepressants",68177.1,6
+2019,"_Z","N06D","Anti-dementia drugs",5760.1,6
+2019,"_Z","N07B","Drugs used in addictive disorders",1570,6
+2019,"_Z","R","Respiratory system",177156,6
+2019,"_Z","R03","Drugs for obstructive airway diseases",63428.3,6
+2020,"_Z","_O","Products not elsewhere classified",371747,6
+2020,"_Z","_T","Total",2256791,6
+2020,"_Z","A","Alimentary tract and metabolism",386149.3,6
+2020,"_Z","A02A","Antacids",15374.1,6
+2020,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",32954.7,6
+2020,"_Z","A10","Drugs used in diabetes",163754.9,6
+2020,"_Z","A10A","Insulins and analogues",63305.2,6
+2020,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",100449.6,6
+2020,"_Z","B","Blood and blood forming organs",132375.2,6
+2020,"_Z","C","Cardiovascular system",164388.2,6
+2020,"_Z","C01A","Cardiac glycosides",219.2,6
+2020,"_Z","C01B","Antiarrhythmics, Class I and III",2691.6,6
+2020,"_Z","C02","Antihypertensives",6493.5,6
+2020,"_Z","C03","Diuretics",7499.4,6
+2020,"_Z","C07","Beta blocking agents",21678,6
+2020,"_Z","C08","Calcium channel blockers",7416.2,6
+2020,"_Z","C09","Agents acting on the Renin-Angiotensin system",70472.7,6
+2020,"_Z","C10","Lipid modifying agents",35280.1,6
+2020,"_Z","G","Genito urinary system and sex hormones",198466.6,6
+2020,"_Z","G03","Sex hormones and modulators of the genital system",152228.4,6
+2020,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",56130.5,6
+2020,"_Z","J","Antiinfectives for systemic use",322596.4,6
+2020,"_Z","J01","Antibacterials for systemic use",61597.9,6
+2020,"_Z","M","Musculo-skeletal system",113432.5,6
+2020,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",74912.4,6
+2020,"_Z","N","Nervous system",363153.1,6
+2020,"_Z","N02","Analgesics",67527.8,6
+2020,"_Z","N05A","Antipsychotics",41941,6
+2020,"_Z","N05B","Anxiolytics",16685.7,6
+2020,"_Z","N05C","Hypnotics and sedatives",32118.2,6
+2020,"_Z","N06A","Antidepressants",78573.1,6
+2020,"_Z","N06D","Anti-dementia drugs",6169.9,6
+2020,"_Z","N07B","Drugs used in addictive disorders",1487.4,6
+2020,"_Z","R","Respiratory system",148352.1,6
+2020,"_Z","R03","Drugs for obstructive airway diseases",64172.2,6
+2021,"_Z","_O","Products not elsewhere classified",417691.3,6
+2021,"_Z","_T","Total",2560684.2,6
+2021,"_Z","A","Alimentary tract and metabolism",464065.9,6
+2021,"_Z","A02A","Antacids",18938.2,6
+2021,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",40213.5,6
+2021,"_Z","A10","Drugs used in diabetes",196578.8,6
+2021,"_Z","A10A","Insulins and analogues",64561.9,6
+2021,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",132016.9,6
+2021,"_Z","B","Blood and blood forming organs",159349.5,6
+2021,"_Z","C","Cardiovascular system",179851.5,6
+2021,"_Z","C01A","Cardiac glycosides",177.8,6
+2021,"_Z","C01B","Antiarrhythmics, Class I and III",2733.5,6
+2021,"_Z","C02","Antihypertensives",5962.7,6
+2021,"_Z","C03","Diuretics",7644.2,6
+2021,"_Z","C07","Beta blocking agents",22458.2,6
+2021,"_Z","C08","Calcium channel blockers",6875,6
+2021,"_Z","C09","Agents acting on the Renin-Angiotensin system",76975.9,6
+2021,"_Z","C10","Lipid modifying agents",41613.4,6
+2021,"_Z","G","Genito urinary system and sex hormones",215588.7,6
+2021,"_Z","G03","Sex hormones and modulators of the genital system",159892,6
+2021,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",65068.2,6
+2021,"_Z","J","Antiinfectives for systemic use",333386.1,6
+2021,"_Z","J01","Antibacterials for systemic use",73619.7,6
+2021,"_Z","M","Musculo-skeletal system",145311.9,6
+2021,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",93152,6
+2021,"_Z","N","Nervous system",410409.4,6
+2021,"_Z","N02","Analgesics",77219.7,6
+2021,"_Z","N05A","Antipsychotics",45088.5,6
+2021,"_Z","N05B","Anxiolytics",20764.3,6
+2021,"_Z","N05C","Hypnotics and sedatives",38569.3,6
+2021,"_Z","N06A","Antidepressants",91551.8,6
+2021,"_Z","N06D","Anti-dementia drugs",6536.2,6
+2021,"_Z","N07B","Drugs used in addictive disorders",1517.9,6
+2021,"_Z","R","Respiratory system",169961.8,6
+2021,"_Z","R03","Drugs for obstructive airway diseases",62945.9,6
+2022,"_Z","_O","Products not elsewhere classified",450102.8,6
+2022,"_Z","_T","Total",2777266.5,6
+2022,"_Z","A","Alimentary tract and metabolism",508417.2,6
+2022,"_Z","A02A","Antacids",18337.4,6
+2022,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",40681.9,6
+2022,"_Z","A10","Drugs used in diabetes",239352.3,6
+2022,"_Z","A10A","Insulins and analogues",70559.6,6
+2022,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",168792.7,6
+2022,"_Z","B","Blood and blood forming organs",164147.5,6
+2022,"_Z","C","Cardiovascular system",189257,6
+2022,"_Z","C01A","Cardiac glycosides",166.4,6
+2022,"_Z","C01B","Antiarrhythmics, Class I and III",2795.1,6
+2022,"_Z","C02","Antihypertensives",6570.7,6
+2022,"_Z","C03","Diuretics",7608.3,6
+2022,"_Z","C07","Beta blocking agents",23533.8,6
+2022,"_Z","C08","Calcium channel blockers",6689.7,6
+2022,"_Z","C09","Agents acting on the Renin-Angiotensin system",82510.3,6
+2022,"_Z","C10","Lipid modifying agents",43174.1,6
+2022,"_Z","G","Genito urinary system and sex hormones",217557.8,6
+2022,"_Z","G03","Sex hormones and modulators of the genital system",156653.6,6
+2022,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",75898.4,6
+2022,"_Z","J","Antiinfectives for systemic use",352389,6
+2022,"_Z","J01","Antibacterials for systemic use",92073.9,6
+2022,"_Z","M","Musculo-skeletal system",143643.7,6
+2022,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",103875.1,6
+2022,"_Z","N","Nervous system",425480,6
+2022,"_Z","N02","Analgesics",105911.6,6
+2022,"_Z","N05A","Antipsychotics",48663.1,6
+2022,"_Z","N05B","Anxiolytics",21587.1,6
+2022,"_Z","N05C","Hypnotics and sedatives",29171.7,6
+2022,"_Z","N06A","Antidepressants",99953,6
+2022,"_Z","N06D","Anti-dementia drugs",6559.2,6
+2022,"_Z","N07B","Drugs used in addictive disorders",1173.8,6
+2022,"_Z","R","Respiratory system",250373.1,6
+2022,"_Z","R03","Drugs for obstructive airway diseases",79006,6
+2023,"_Z","_O","Products not elsewhere classified",527430.1,6
+2023,"_Z","_T","Total",3102541,6
+2023,"_Z","A","Alimentary tract and metabolism",578291,6
+2023,"_Z","A02A","Antacids",19298.7,6
+2023,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",39836.9,6
+2023,"_Z","A10","Drugs used in diabetes",296401.8,6
+2023,"_Z","A10A","Insulins and analogues",81678.4,6
+2023,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",214723.4,6
+2023,"_Z","B","Blood and blood forming organs",179287.4,6
+2023,"_Z","C","Cardiovascular system",204389.8,6
+2023,"_Z","C01A","Cardiac glycosides",170.5,6
+2023,"_Z","C01B","Antiarrhythmics, Class I and III",3056.2,6
+2023,"_Z","C02","Antihypertensives",7881.8,6
+2023,"_Z","C03","Diuretics",8546.7,6
+2023,"_Z","C07","Beta blocking agents",24180.9,6
+2023,"_Z","C08","Calcium channel blockers",7564,6
+2023,"_Z","C09","Agents acting on the Renin-Angiotensin system",89477.5,6
+2023,"_Z","C10","Lipid modifying agents",46446.4,6
+2023,"_Z","G","Genito urinary system and sex hormones",223400,6
+2023,"_Z","G03","Sex hormones and modulators of the genital system",157645.9,6
+2023,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",85274,6
+2023,"_Z","J","Antiinfectives for systemic use",388822.8,6
+2023,"_Z","J01","Antibacterials for systemic use",109727.1,6
+2023,"_Z","M","Musculo-skeletal system",153190.4,6
+2023,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",108080.8,6
+2023,"_Z","N","Nervous system",466640.7,6
+2023,"_Z","N02","Analgesics",112189.6,6
+2023,"_Z","N05A","Antipsychotics",55057.9,6
+2023,"_Z","N05B","Anxiolytics",23676.5,6
+2023,"_Z","N05C","Hypnotics and sedatives",31024.7,6
+2023,"_Z","N06A","Antidepressants",108281.4,6
+2023,"_Z","N06D","Anti-dementia drugs",7253.3,6
+2023,"_Z","N07B","Drugs used in addictive disorders",1469.8,6
+2023,"_Z","R","Respiratory system",295814.8,6
+2023,"_Z","R03","Drugs for obstructive airway diseases",96880.4,6
+2024,"_Z","_O","Products not elsewhere classified",577958.7,6
+2024,"_Z","_T","Total",3419766.1,6
+2024,"_Z","A","Alimentary tract and metabolism",669758.8,6
+2024,"_Z","A02A","Antacids",19523.5,6
+2024,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",40425.9,6
+2024,"_Z","A10","Drugs used in diabetes",361836.8,6
+2024,"_Z","A10A","Insulins and analogues",98328.6,6
+2024,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",263508.2,6
+2024,"_Z","B","Blood and blood forming organs",190708.8,6
+2024,"_Z","C","Cardiovascular system",219285.3,6
+2024,"_Z","C01A","Cardiac glycosides",155.4,6
+2024,"_Z","C01B","Antiarrhythmics, Class I and III",3451.5,6
+2024,"_Z","C02","Antihypertensives",8172.3,6
+2024,"_Z","C03","Diuretics",9589.7,6
+2024,"_Z","C07","Beta blocking agents",24139.1,6
+2024,"_Z","C08","Calcium channel blockers",7791.3,6
+2024,"_Z","C09","Agents acting on the Renin-Angiotensin system",98742.1,6
+2024,"_Z","C10","Lipid modifying agents",48784.6,6
+2024,"_Z","G","Genito urinary system and sex hormones",229121.5,6
+2024,"_Z","G03","Sex hormones and modulators of the genital system",160811.6,6
+2024,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",85817.3,6
+2024,"_Z","J","Antiinfectives for systemic use",442856.6,6
+2024,"_Z","J01","Antibacterials for systemic use",108201.8,6
+2024,"_Z","M","Musculo-skeletal system",168738.7,6
+2024,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",105918.7,6
+2024,"_Z","N","Nervous system",514354.5,6
+2024,"_Z","N02","Analgesics",116285.1,6
+2024,"_Z","N05A","Antipsychotics",60705.6,6
+2024,"_Z","N05B","Anxiolytics",25890.2,6
+2024,"_Z","N05C","Hypnotics and sedatives",31768.2,6
+2024,"_Z","N06A","Antidepressants",122040.8,6
+2024,"_Z","N06D","Anti-dementia drugs",7462.6,6
+2024,"_Z","N07B","Drugs used in addictive disorders",1783.9,6
+2024,"_Z","R","Respiratory system",321165.8,6
+2024,"_Z","R03","Drugs for obstructive airway diseases",104979.2,6
+2025,"_Z","_O","Products not elsewhere classified",646366,6
+2025,"_Z","_T","Total",3656375.8,6
+2025,"_Z","A","Alimentary tract and metabolism",739665.1,6
+2025,"_Z","A02A","Antacids",18806.5,6
+2025,"_Z","A02B","Drugs for peptic ulcer and gastro-oesophageal reflux diseases (GORD)",40651.3,6
+2025,"_Z","A10","Drugs used in diabetes",424111.5,6
+2025,"_Z","A10A","Insulins and analogues",103425,6
+2025,"_Z","A10B","Blood glucose lowering drugs, excluding insulins",320686.5,6
+2025,"_Z","B","Blood and blood forming organs",199165.9,6
+2025,"_Z","C","Cardiovascular system",229249.5,6
+2025,"_Z","C01A","Cardiac glycosides",142.5,6
+2025,"_Z","C01B","Antiarrhythmics, Class I and III",4101,6
+2025,"_Z","C02","Antihypertensives",8873,6
+2025,"_Z","C03","Diuretics",9517.1,6
+2025,"_Z","C07","Beta blocking agents",24283.7,6
+2025,"_Z","C08","Calcium channel blockers",7496.5,6
+2025,"_Z","C09","Agents acting on the Renin-Angiotensin system",102872.8,6
+2025,"_Z","C10","Lipid modifying agents",52079.6,6
+2025,"_Z","G","Genito urinary system and sex hormones",244966.8,6
+2025,"_Z","G03","Sex hormones and modulators of the genital system",172455.1,6
+2025,"_Z","H","Systemic hormonal preparations, excluding sex hormones and insulins",86448.1,6
+2025,"_Z","J","Antiinfectives for systemic use",438273.1,6
+2025,"_Z","J01","Antibacterials for systemic use",106005.4,6
+2025,"_Z","M","Musculo-skeletal system",172972,6
+2025,"_Z","M01A","Antiinflammatory and antirheumatic products non-steroids",106613.5,6
+2025,"_Z","N","Nervous system",554558.2,6
+2025,"_Z","N02","Analgesics",104951.5,6
+2025,"_Z","N05A","Antipsychotics",64838.2,6
+2025,"_Z","N05B","Anxiolytics",27547.2,6
+2025,"_Z","N05C","Hypnotics and sedatives",33920.2,6
+2025,"_Z","N06A","Antidepressants",134265.9,6
+2025,"_Z","N06D","Anti-dementia drugs",7775,6
+2025,"_Z","N07B","Drugs used in addictive disorders",2018.9,6
+2025,"_Z","R","Respiratory system",344711,6
+2025,"_Z","R03","Drugs for obstructive airway diseases",114180.9,6

@@ -1,0 +1,61 @@
+"anio","codigo","actividad","n_empresas","ventas_uf","trabajadores"
+2005,"210000","Fabricación",146,42259758,10987
+2006,"210000","Fabricación",144,43286607,11396
+2007,"210000","Fabricación",156,49048936,12828
+2008,"210000","Fabricación",160,47670050,12814
+2009,"210000","Fabricación",172,51409360,12656
+2010,"210000","Fabricación",170,57914269,15457
+2011,"210000","Fabricación",170,61576215,15917
+2012,"210000","Fabricación",173,73805328,17324
+2013,"210000","Fabricación",176,80433056,18787
+2014,"210000","Fabricación",176,84819047,19217
+2015,"210000","Fabricación",137,73978399,15220
+2016,"210000","Fabricación",117,66240709,11768
+2017,"210000","Fabricación",128,63902813,12364
+2018,"210000","Fabricación",116,63494023,12599
+2019,"210000","Fabricación",115,72897283,12934
+2020,"210000","Fabricación",143,120623656,13638
+2021,"210000","Fabricación",170,151009584,13616
+2022,"210000","Fabricación",170,159886606,13775
+2023,"210000","Fabricación",168,100223023,14277
+2024,"210000","Fabricación",184,90707886,13200
+2005,"464907","Venta al por mayor",38,5275259,771
+2006,"464907","Venta al por mayor",57,6401645,746
+2007,"464907","Venta al por mayor",70,4788464,709
+2008,"464907","Venta al por mayor",76,4445856,690
+2009,"464907","Venta al por mayor",109,7196995,1012
+2010,"464907","Venta al por mayor",133,15070260,1300
+2011,"464907","Venta al por mayor",142,17459718,1642
+2012,"464907","Venta al por mayor",165,17336604,1839
+2013,"464907","Venta al por mayor",190,16525275,2092
+2014,"464907","Venta al por mayor",233,35478123,2460
+2015,"464907","Venta al por mayor",238,28086383,3256
+2016,"464907","Venta al por mayor",225,28029247,3282
+2017,"464907","Venta al por mayor",237,38399029,3105
+2018,"464907","Venta al por mayor",306,319646010,4317
+2019,"464907","Venta al por mayor",407,546136299,5307
+2020,"464907","Venta al por mayor",763,865429228,8444
+2021,"464907","Venta al por mayor",943,439133285,9793
+2022,"464907","Venta al por mayor",929,1201350168,11090
+2023,"464907","Venta al por mayor",940,161614649,9223
+2024,"464907","Venta al por mayor",905,157339447,8830
+2005,"477201","Venta al por menor (farmacias)",1150,24602728,10091
+2006,"477201","Venta al por menor (farmacias)",1247,41935485,18062
+2007,"477201","Venta al por menor (farmacias)",1606,16603027,10456
+2008,"477201","Venta al por menor (farmacias)",1592,20225558,13778
+2009,"477201","Venta al por menor (farmacias)",1571,41027701,15852
+2010,"477201","Venta al por menor (farmacias)",1610,23898039,14946
+2011,"477201","Venta al por menor (farmacias)",1672,49085663,23706
+2012,"477201","Venta al por menor (farmacias)",1753,31925213,20689
+2013,"477201","Venta al por menor (farmacias)",1798,32063986,20815
+2014,"477201","Venta al por menor (farmacias)",1875,37919528,24443
+2015,"477201","Venta al por menor (farmacias)",1931,36962903,40184
+2016,"477201","Venta al por menor (farmacias)",1900,42840158,48763
+2017,"477201","Venta al por menor (farmacias)",2005,35266061,50509
+2018,"477201","Venta al por menor (farmacias)",2316,67770913,38628
+2019,"477201","Venta al por menor (farmacias)",2522,70944189,34449
+2020,"477201","Venta al por menor (farmacias)",2894,77726547,49574
+2021,"477201","Venta al por menor (farmacias)",3383,91812154,55195
+2022,"477201","Venta al por menor (farmacias)",3659,125537291,63804
+2023,"477201","Venta al por menor (farmacias)",3837,124638008,76544
+2024,"477201","Venta al por menor (farmacias)",3895,126585537,81225

@@ -1,0 +1,564 @@
+<title>Receta por DCI en Chile</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Public+Sans:wght@400;500;600;700&display=swap">
+<style>
+:root {
+  --paper: #FBFCFA; --surface: #F0F4F1; --surface-2: #E4ECE7; --ink: #111814; --muted: #56625A;
+  --line: #D5DDD7; --line-strong: #B9C4BC; --green: #2D6A4F; --green-soft: #DCEBE2; --on-green: #FFFFFF;
+  --amber: #B7791F; --amber-soft: #F4E6CF; --on-amber: #FFFFFF;
+  --serif: "Newsreader", "Cambria", Georgia, serif;
+  --sans: "Public Sans", "Calibri", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --paper: #0E1511; --surface: #151F19; --surface-2: #1C2922; --ink: #E8EEEA; --muted: #9AA89F;
+    --line: #2A3830; --line-strong: #3D4F44; --green: #62B08A; --green-soft: #1F3A2D; --on-green: #0E1511;
+    --amber: #D9A24B; --amber-soft: #3A2D18; --on-amber: #0E1511;
+  }
+}
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --paper: #0E1511; --surface: #151F19; --surface-2: #1C2922; --ink: #E8EEEA; --muted: #9AA89F;
+  --line: #2A3830; --line-strong: #3D4F44; --green: #62B08A; --green-soft: #1F3A2D; --on-green: #0E1511;
+  --amber: #D9A24B; --amber-soft: #3A2D18; --on-amber: #0E1511;
+}
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+/* Los hijos de una grilla no se achican bajo su contenido si no se indica: sin esto, la
+   matriz de 780 px ensancharía toda la página en pantallas angostas */
+.pagina > *, section > *, .calc > *, .dos > *, .resultados > *, .bloque > *, .cabecera > * { min-width: 0; }
+body { background: var(--paper); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.55; padding-inline: 20px; }
+.pagina { max-width: 1080px; margin: 0 auto; padding-block: 36px 64px; display: grid; gap: 72px; }
+h1, h2, h3 { font-family: var(--serif); font-weight: 600; color: var(--ink); text-wrap: balance; margin: 0; }
+h1 { font-size: clamp(2.3rem, 5.5vw, 3.8rem); line-height: 1.04; letter-spacing: -0.01em; }
+h2 { font-size: clamp(1.6rem, 3.2vw, 2.25rem); line-height: 1.12; }
+h3 { font-size: 1.25rem; line-height: 1.2; }
+p { margin: 0; }
+.eyebrow { font-size: 0.76rem; letter-spacing: 0.09em; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+.lede { font-size: 1.15rem; max-width: 62ch; }
+.texto { max-width: 68ch; }
+.muted { color: var(--muted); }
+.num { font-variant-numeric: tabular-nums; }
+a { color: var(--ink); text-underline-offset: 3px; }
+:focus-visible { outline: 2px solid var(--green); outline-offset: 2px; }
+
+/* Cabecera */
+.cabecera { display: grid; gap: 22px; }
+.nav { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 0.9rem; }
+.nav a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
+.nav a:hover { color: var(--ink); border-color: var(--ink); }
+.autor { font-size: 0.9rem; color: var(--muted); }
+.cifras { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px 28px; border-top: 1px solid var(--line); padding-top: 20px; }
+.cifra { display: grid; gap: 4px; align-content: start; }
+.cifra .n { font-family: var(--serif); font-size: 2.2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+.cifra .t { font-size: 0.92rem; color: var(--muted); max-width: 32ch; }
+
+section { display: grid; gap: 22px; scroll-margin-top: 16px; }
+.encabezado { display: grid; gap: 10px; }
+
+/* Matriz de dos ejes */
+.matriz-wrap { overflow-x: auto; }
+.matriz { display: grid; grid-template-columns: 170px repeat(5, minmax(118px, 1fr)); min-width: 780px; border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.matriz > div { border-top: 1px solid var(--line); border-left: 1px solid var(--line); padding: 10px; }
+.matriz .esquina { border-top: 0; border-left: 0; font-size: 0.78rem; color: var(--muted); display: flex; align-items: end; }
+.matriz .col { border-top: 0; font-size: 0.82rem; display: grid; align-content: end; gap: 2px; }
+.matriz .fil { border-left: 0; font-size: 0.82rem; display: grid; align-content: center; gap: 2px; }
+.cod { font-weight: 700; font-size: 0.78rem; letter-spacing: 0.04em; color: var(--muted); }
+.celda { min-height: 88px; display: flex; flex-wrap: wrap; align-content: center; justify-content: center; gap: 6px; }
+.celda.sust, .col.sust { background: var(--amber-soft); }
+.chip { font: inherit; font-size: 0.82rem; line-height: 1.2; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line-strong); background: var(--paper); color: var(--ink); cursor: pointer; }
+.chip:hover { border-color: var(--ink); }
+.chip.proyecto { background: var(--green); border-color: var(--green); color: var(--on-green); font-weight: 600; }
+.chip.chile { border: 1.5px solid var(--ink); font-weight: 600; }
+.chip.alternativo { border-style: dashed; }
+.chip[aria-pressed="true"] { box-shadow: 0 0 0 2px var(--paper), 0 0 0 4px var(--ink); }
+.leyenda-matriz { display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 0.85rem; color: var(--muted); align-items: center; }
+.muestra { display: inline-block; width: 14px; height: 14px; border-radius: 3px; vertical-align: -2px; margin-right: 6px; background: var(--amber-soft); border: 1px solid var(--line-strong); }
+
+.detalle { background: var(--surface); border-radius: 12px; padding: 18px 20px; display: grid; gap: 10px; }
+.detalle .fila-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.88rem; color: var(--muted); }
+.detalle .efecto { font-family: var(--serif); font-size: 1.5rem; font-variant-numeric: tabular-nums; }
+.etiqueta { display: inline-block; font-size: 0.74rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; padding: 3px 8px; border-radius: 4px; background: var(--surface-2); color: var(--ink); }
+.etiqueta.alerta { background: var(--amber-soft); }
+.boton { font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 14px; border-radius: 8px; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); cursor: pointer; justify-self: start; }
+.boton:hover { background: var(--ink); color: var(--paper); }
+
+/* Evidencia: puntos con intervalos */
+.ev { display: grid; gap: 2px; }
+.ev-fila { display: grid; grid-template-columns: 200px 1fr 170px; align-items: center; gap: 14px; padding: 6px 8px; border-radius: 8px; border: 0; background: none; color: inherit; font: inherit; text-align: left; width: 100%; cursor: pointer; }
+.ev-fila:hover, .ev-fila[aria-pressed="true"] { background: var(--surface); }
+.ev-fila .nom { font-size: 0.95rem; }
+.ev-fila .nom small { display: block; color: var(--muted); font-size: 0.78rem; }
+.ev-fila .val { font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+.pista { position: relative; height: 26px; }
+.pista .cero { position: absolute; top: 0; bottom: 0; border-left: 1px dashed var(--muted); }
+.pista .int { position: absolute; top: 11px; height: 4px; border-radius: 2px; background: var(--line-strong); }
+.pista .pt { position: absolute; top: 5px; width: 16px; height: 16px; margin-left: -8px; border-radius: 50%; background: var(--green); }
+.pista .pt.sust { background: var(--amber); }
+.pista .pt.no { background: var(--paper); border: 2px solid var(--muted); }
+.ev-eje { display: grid; grid-template-columns: 200px 1fr 170px; gap: 14px; padding-inline: 8px; font-size: 0.8rem; color: var(--muted); }
+.ev-eje .ticks { position: relative; height: 34px; border-top: 1px solid var(--line); }
+.ev-eje .ticks span { position: absolute; top: 4px; transform: translateX(-50%); font-variant-numeric: tabular-nums; }
+.ev-eje .ticks .tit { top: 20px; left: 50%; white-space: nowrap; }
+
+.dos { display: grid; grid-template-columns: 1.4fr 1fr; gap: 28px; align-items: start; }
+.grafico { width: 100%; }
+.grafico svg { display: block; width: 100%; height: auto; }
+.grafico .eje text { fill: var(--muted); font-size: 12px; font-family: var(--sans); }
+.grafico .eje line { stroke: var(--line); }
+.grafico .banda { fill: var(--green-soft); }
+.grafico .l-obs { stroke: var(--ink); stroke-width: 2.4; fill: none; }
+.grafico .l-sin { stroke: var(--green); stroke-width: 2.4; fill: none; stroke-dasharray: 7 5; }
+.grafico .p-obs { fill: var(--ink); }
+.grafico .p-sin { fill: var(--paper); stroke: var(--green); stroke-width: 2; }
+.grafico .ley { stroke: var(--muted); stroke-dasharray: 3 4; }
+.grafico .ley-t { fill: var(--muted); font-size: 12px; font-family: var(--sans); }
+.leyenda { display: flex; flex-wrap: wrap; gap: 6px 18px; font-size: 0.85rem; color: var(--muted); }
+.leyenda i { display: inline-block; width: 22px; height: 0; vertical-align: middle; margin-right: 6px; border-top: 2.4px solid var(--ink); }
+.leyenda i.sin { border-top: 2.4px dashed var(--green); }
+.leyenda i.ban { height: 10px; border: 0; background: var(--green-soft); }
+.lista-datos { display: grid; gap: 14px; }
+.lista-datos div { border-top: 1px solid var(--line); padding-top: 10px; display: grid; gap: 2px; }
+.lista-datos .n { font-family: var(--serif); font-size: 1.9rem; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.lista-datos .t { font-size: 0.9rem; color: var(--muted); }
+
+/* Calculadora */
+.calc { display: grid; grid-template-columns: minmax(280px, 360px) 1fr; gap: 32px; align-items: start; }
+.controles { background: var(--surface); border-radius: 12px; padding: 20px; display: grid; gap: 20px; }
+fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: 8px; }
+legend, .control-t { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--muted); padding: 0; margin-bottom: 4px; }
+.seg { display: flex; flex-wrap: wrap; gap: 6px; }
+.seg label { position: relative; }
+.seg input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.seg span { display: inline-block; font-size: 0.88rem; padding: 6px 11px; border-radius: 8px; border: 1px solid var(--line-strong); background: var(--paper); cursor: pointer; }
+.seg input:checked + span { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+.seg input:focus-visible + span { outline: 2px solid var(--green); outline-offset: 2px; }
+.desc-esc { font-size: 0.88rem; color: var(--muted); }
+.control { display: grid; gap: 4px; }
+.control .cab { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; }
+.control label { font-size: 0.92rem; font-weight: 600; }
+.control output { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
+.control .ayuda { font-size: 0.8rem; color: var(--muted); }
+input[type="range"] { width: 100%; accent-color: var(--green); }
+.check { display: flex; gap: 8px; align-items: start; font-size: 0.9rem; }
+.check input { margin-top: 4px; accent-color: var(--green); }
+.resultados { display: grid; gap: 22px; }
+.frase { font-size: 1.12rem; max-width: 64ch; }
+.aviso { font-size: 0.9rem; background: var(--amber-soft); border-radius: 8px; padding: 10px 14px; max-width: 70ch; }
+.tiles { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.tile { border: 1px solid var(--line); border-radius: 12px; padding: 14px 16px; display: grid; gap: 4px; align-content: start; }
+.tile .k { font-size: 0.8rem; font-weight: 600; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); }
+.tile .n { font-family: var(--serif); font-size: 2rem; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.tile .t { font-size: 0.88rem; color: var(--muted); }
+.bloque { display: grid; gap: 10px; }
+.act { display: grid; gap: 6px; }
+.act-fila { display: grid; grid-template-columns: 190px 1fr 92px; align-items: center; gap: 12px; font-size: 0.92rem; }
+.act-pista { position: relative; height: 22px; background: linear-gradient(var(--line), var(--line)) no-repeat center / 1px 100%; }
+.act-barra { position: absolute; top: 2px; height: 18px; border-radius: 3px; }
+.act-barra.pierde { background: var(--amber); }
+.act-barra.gana { background: var(--green); }
+.act-fila .v { text-align: right; font-variant-numeric: tabular-nums; font-weight: 600; }
+.cls { display: grid; gap: 5px; }
+.cls-fila { display: grid; grid-template-columns: 230px 1fr 74px; align-items: center; gap: 12px; font-size: 0.9rem; }
+.cls-pista { height: 12px; background: var(--surface-2); border-radius: 3px; overflow: hidden; }
+.cls-barra { height: 100%; background: var(--green); border-radius: 3px; }
+.cls-fila .v { text-align: right; font-variant-numeric: tabular-nums; }
+.nota-calc { font-size: 0.85rem; color: var(--muted); max-width: 75ch; }
+@media (prefers-reduced-motion: no-preference) {
+  .act-barra, .cls-barra, .pista .pt, .pista .int { transition: all 0.25s ease; }
+}
+
+/* Supuestos y fuentes */
+.supuestos { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.supuesto { border-top: 2px solid var(--line-strong); padding-top: 10px; display: grid; gap: 4px; }
+.supuesto.fuerte { border-top-color: var(--amber); }
+.supuesto h3 { font-family: var(--sans); font-size: 1rem; font-weight: 700; }
+.supuesto p { font-size: 0.92rem; color: var(--muted); }
+.fuentes { font-size: 0.9rem; display: grid; gap: 6px; padding-left: 18px; margin: 0; }
+footer { font-size: 0.85rem; color: var(--muted); border-top: 1px solid var(--line); padding-top: 16px; }
+
+@media (max-width: 860px) {
+  .calc, .dos { grid-template-columns: 1fr; }
+  .tiles { grid-template-columns: 1fr; }
+}
+@media (max-width: 640px) {
+  .ev-fila { grid-template-columns: 1fr; gap: 2px; }
+  .ev-eje { grid-template-columns: 1fr; }
+  .ev-eje > span:first-child, .ev-eje > span:last-child { display: none; }
+  .act-fila { grid-template-columns: 1fr 70px; }
+  .act-fila .act-pista { grid-column: 1 / -1; grid-row: 2; }
+  .cls-fila { grid-template-columns: 1fr 64px; }
+  .cls-fila .cls-pista { grid-column: 1 / -1; grid-row: 2; }
+}
+</style>
+
+<main class="pagina">
+  <header class="cabecera">
+    <nav class="nav" aria-label="Secciones">
+      <a href="#ejes">Los dos ejes</a><a href="#evidencia">Evidencia</a><a href="#calculadora">Calculadora</a><a href="#supuestos">Supuestos y fuentes</a>
+    </nav>
+    <p class="eyebrow">Boletín 17.355-11 · Impacto en la industria farmacéutica</p>
+    <h1>Receta por DCI en Chile</h1>
+    <p class="lede">El proyecto obliga a recetar por Denominación Común Internacional, pero deja igual la regla en la farmacia: el cambio a un bioequivalente sigue dependiendo de que el paciente lo pida. Esta página reúne la evidencia de otros países y de Chile, y permite calcular cuánto dinero cambiaría de manos con cada diseño de la ley.</p>
+    <p class="autor">Diego Pakomio · Economía, FEN Universidad de Chile · septiembre de 2026</p>
+    <div class="cifras" id="cifras"></div>
+  </header>
+
+  <section id="ejes" aria-labelledby="t-ejes">
+    <div class="encabezado">
+      <p class="eyebrow">1 · El diseño de la política</p>
+      <h2 id="t-ejes">Dos ejes: cómo se receta y qué pasa en la farmacia</h2>
+      <p class="texto">El proyecto mueve a Chile hacia arriba en esta grilla (la receta), no hacia la derecha (la farmacia). Selecciona un caso para ver su régimen y el efecto estimado.</p>
+    </div>
+    <div class="matriz-wrap"><div class="matriz" id="matriz" role="group" aria-label="Clasificación de países por forma de la receta y regla en la farmacia"></div></div>
+    <div class="leyenda-matriz"><span><span class="muestra"></span>Sustitución por defecto u obligatoria (alternativo 2)</span><span>Clasificación a partir de las normas de cada país, Vogler et al. (2012) y OMS (2018).</span></div>
+    <div class="detalle" id="detalle-matriz" aria-live="polite"></div>
+  </section>
+
+  <section id="evidencia" aria-labelledby="t-ev">
+    <div class="encabezado">
+      <p class="eyebrow">2 · Evidencia</p>
+      <h2 id="t-ev">Solo con cambio obligatorio al más barato aparece un efecto grande</h2>
+      <p class="texto">Efecto de cada reforma sobre la participación de los genéricos en el valor vendido, en puntos porcentuales. El punto es el promedio de los años posteriores; la barra, su intervalo. Los casos con punto vacío no permiten conclusiones.</p>
+    </div>
+    <div class="ev" id="ev" role="group" aria-label="Efectos estimados por país"></div>
+    <div class="detalle" id="detalle-ev" aria-live="polite"></div>
+    <div class="dos">
+      <div class="bloque">
+        <h3>Chile 2014: la ley vigente no movió la participación de genéricos</h3>
+        <div class="grafico" id="g-chile" role="img" aria-label="Participación de genéricos en valor, Chile y Chile sintético, 2007 a 2019"></div>
+        <div class="leyenda"><span><i></i>Chile</span><span><i class="sin"></i>Chile sintético</span><span><i class="ban"></i>Intervalo de predicción</span></div>
+      </div>
+      <div class="lista-datos" id="datos-chile"></div>
+    </div>
+  </section>
+
+  <section id="calculadora" aria-labelledby="t-calc">
+    <div class="encabezado">
+      <p class="eyebrow">3 · Calculadora</p>
+      <h2 id="t-calc">Cuánto dinero cambiaría de manos al año</h2>
+      <p class="texto">Elige un escenario y ajusta los supuestos. Los valores iniciales son los del estudio. Montos en miles de millones de pesos de 2025, a precios de farmacia con IVA.</p>
+    </div>
+    <div class="calc">
+      <form class="controles" id="controles">
+        <fieldset>
+          <legend>Escenario</legend>
+          <div class="seg" id="seg-esc"></div>
+          <p class="desc-esc" id="desc-esc"></p>
+        </fieldset>
+        <fieldset id="fs-fuente">
+          <legend>Fuente del efecto</legend>
+          <div class="seg" id="seg-fuente"></div>
+        </fieldset>
+        <fieldset id="fs-punto">
+          <legend>Punto del intervalo</legend>
+          <div class="seg" id="seg-punto"></div>
+        </fieldset>
+        <div class="control" id="c-propio" hidden>
+          <div class="cab"><label for="propio">Cambio en la participación de genéricos</label><output id="o-propio" for="propio"></output></div>
+          <input type="range" id="propio" min="-3" max="10" step="0.1">
+        </div>
+        <div class="control">
+          <div class="cab"><label for="razon">Precio del referente / bioequivalente</label><output id="o-razon" for="razon"></output></div>
+          <input type="range" id="razon" min="1.2" max="4" step="0.05">
+          <p class="ayuda">1,43: Danzon et al. (2015) · 2: FNE (2020), dentro del mismo medicamento · 3: con marca frente a sin marca (FNE 2020)</p>
+        </div>
+        <div class="control" id="c-expo">
+          <div class="cab"><label for="expo">Exposición del mercado chileno</label><output id="o-expo" for="expo"></output></div>
+          <input type="range" id="expo" min="0.4" max="1" step="0.01">
+          <p class="ayuda" id="ayuda-expo">Parte del mercado con alternativas bioequivalentes. Descuenta los efectos medidos fuera de Chile.</p>
+        </div>
+        <div class="control">
+          <div class="cab"><label for="margen">Margen bruto de las farmacias</label><output id="o-margen" for="margen"></output></div>
+          <input type="range" id="margen" min="0.3" max="0.45" step="0.01">
+          <p class="ayuda">FNE (2020): entre 35% y 41% en las grandes cadenas, 2015-2018.</p>
+        </div>
+        <label class="check" for="siniva"><input type="checkbox" id="siniva"><span>Suponer que el total de la OCDE no incluye IVA (el mercado sube 19%)</span></label>
+        <button type="button" class="boton" id="reset">Volver a los supuestos del estudio</button>
+      </form>
+      <div class="resultados" aria-live="polite">
+        <p class="frase" id="frase"></p>
+        <p class="aviso" id="aviso" hidden></p>
+        <div class="tiles" id="tiles"></div>
+        <div class="bloque">
+          <h3>Quién gana y quién pierde</h3>
+          <div class="act" id="act"></div>
+        </div>
+        <div class="bloque">
+          <h3 id="t-cls">Dónde se concentra el cambio</h3>
+          <div class="cls" id="cls"></div>
+        </div>
+        <p class="nota-calc" id="nota-calc"></p>
+      </div>
+    </div>
+  </section>
+
+  <section id="supuestos" aria-labelledby="t-sup">
+    <div class="encabezado">
+      <p class="eyebrow">4 · Supuestos y fuentes</p>
+      <h2 id="t-sup">Supuestos que conviene tener presentes</h2>
+    </div>
+    <div class="supuestos">
+      <div class="supuesto fuerte"><h3>De Europa a Chile</h3><p>Los efectos vienen de países con reembolso público; en Chile el hogar paga en la farmacia. Es el supuesto más débil: se declara, no se corrige.</p></div>
+      <div class="supuesto"><h3>Precios constantes</h3><p>Solo cambian las cajas. Entre 2015 y 2019 los referentes no bajaron sus precios de forma sustantiva (FNE 2020).</p></div>
+      <div class="supuesto"><h3>La exposición es un techo</h3><p>Cuenta productos registrados en el ISP, no vendidos.</p></div>
+      <div class="supuesto"><h3>Los similares cuentan como genéricos</h3><p>Si la ley mueve ventas entre similares de marca y bioequivalentes sin marca, esta medida no lo ve.</p></div>
+      <div class="supuesto"><h3>Tamaño del mercado estimado</h3><p id="sup-mercado"></p></div>
+      <div class="supuesto"><h3>Efectos de paquetes de reformas</h3><p>Chile 2014 y España 2012 cambiaron varias reglas a la vez.</p></div>
+    </div>
+    <div class="bloque">
+      <h3>Fuentes principales</h3>
+      <ul class="fuentes">
+        <li>OCDE, Health Statistics: participación de genéricos y ventas farmacéuticas (datos de IQVIA para Chile). <a href="https://data-explorer.oecd.org/" target="_blank" rel="noopener">data-explorer.oecd.org</a></li>
+        <li>Fiscalía Nacional Económica (2020). Estudio de Mercado sobre Medicamentos. <a href="https://www.fne.gob.cl/wp-content/uploads/2020/01/Informe-Final.pdf" target="_blank" rel="noopener">Informe final</a></li>
+        <li>Mansilla et al. (2019). Evaluation of the effects of a generic substitution policy implemented in Chile. BMJ Global Health. <a href="https://doi.org/10.1136/bmjgh-2018-000922" target="_blank" rel="noopener">doi:10.1136/bmjgh-2018-000922</a></li>
+        <li>Danzon, Mulcahy y Towse (2015). Pharmaceutical pricing in emerging markets. Health Economics. <a href="https://doi.org/10.1002/hec.3013" target="_blank" rel="noopener">doi:10.1002/hec.3013</a></li>
+        <li>Ley 20.724 y Código Sanitario, art. 101. <a href="https://www.bcn.cl/leychile/navegar?idNorma=1058373" target="_blank" rel="noopener">Biblioteca del Congreso Nacional</a></li>
+        <li>Boletín 17.355-11, comparado del segundo informe de la Comisión de Salud del Senado (23-09-2026).</li>
+        <li>Registro sanitario del ISP. <a href="https://registrosanitario.ispch.gob.cl/" target="_blank" rel="noopener">registrosanitario.ispch.gob.cl</a></li>
+      </ul>
+    </div>
+    <footer id="pie"></footer>
+  </section>
+</main>
+
+<script id="datos" type="application/json">{"generado":"2026-09-25","parametros":{"s0":0.646,"T_mm":2197.28016326247,"E_bar":0.781746950291318,"r":2,"margen":0.38,"iva":0.19,"part_farmacias":0.600944838126997},"fuentes":[{"id":"CHL2014","nombre":"Chile 2014","regimen":"A1 + B1","farmacia":"B1","metodo":"Control sintético para Chile (pieza C)","tau":-0.895886757790305,"inf":-5.22679823665419,"sup":2.66838657215318,"en_chile":true,"estado":"informativo","nota":"Paquete de la Ley 20.724: DCI informativa, cambio a pedido del paciente, prohibición de incentivos y químico farmacéutico todo el horario. Con una fecha falsa en 2011, el método da +0,9 pp.","anios_pre":7,"anios_post":6,"n_donantes":6,"rmspe_pre":0.528968501626941,"p_placebo":0.571428571428571},{"id":"FRA","nombre":"Francia 2015","regimen":"A2 + B2","farmacia":"B2","metodo":"Control sintético por país (pieza B)","tau":-1.34265905707885,"inf":-7.05704920247772,"sup":0.913198990009965,"en_chile":false,"estado":"informativo","nota":"Es el caso más parecido al proyecto chileno: DCI obligatoria con sustitución permitida al farmacéutico.","anios_pre":5,"anios_post":6,"n_donantes":11,"rmspe_pre":0.380282031871449,"p_placebo":0.5},{"id":"EST","nombre":"Estonia 2010","regimen":"A3 + B3","farmacia":"B3","metodo":"Control sintético por país (pieza B)","tau":1.79028985576146,"inf":-3.51962065747171,"sup":5.59612912575319,"en_chile":false,"estado":"informativo","nota":"Señal débil: sube el año de la reforma, pero solo hay 4 años previos.","anios_pre":4,"anios_post":6,"n_donantes":8,"rmspe_pre":0.409241079296373,"p_placebo":0.333333333333333},{"id":"ESP","nombre":"España 2012","regimen":"A3 + B4","farmacia":"B4","metodo":"Control sintético por país (pieza B)","tau":5.82808395204971,"inf":-0.660380274886531,"sup":9.70786674235455,"en_chile":false,"estado":"informativo","nota":"Cambio obligatorio al más barato junto con recortes de precios en plena crisis. Solo 2 años posteriores, por un quiebre de serie en 2014.","anios_pre":8,"anios_post":2,"n_donantes":7,"rmspe_pre":1.05513213700713,"p_placebo":0.375},{"id":"ITA","nombre":"Italia 2013","regimen":"A2 + B3","farmacia":"B3","metodo":"Control sintético por país (pieza B)","tau":-0.649999987626663,"inf":-11.813883911868,"sup":1.10947985863632,"en_chile":false,"estado":"no informativo","nota":"Con el quiebre de serie de 2011 quedan 2 años previos y el sintético es un solo país.","anios_pre":2,"anios_post":6,"n_donantes":11,"rmspe_pre":0.250000000324095,"p_placebo":0.666666666666667},{"id":"SVK","nombre":"Eslovaquia 2012","regimen":"A3 + B4","farmacia":"B4","metodo":"Control sintético por país (pieza B)","tau":-2.38884551777759,"inf":-9.13197087422851,"sup":8.81964104578824,"en_chile":false,"estado":"no informativo","nota":"El sintético no reproduce la trayectoria previa (error de ajuste de 2,1 pp).","anios_pre":8,"anios_post":4,"n_donantes":7,"rmspe_pre":2.08555857553922,"p_placebo":0.875},{"id":"PRT","nombre":"Portugal 2012","regimen":"A2 + B3","farmacia":"B3","metodo":"Control sintético por país (pieza B)","tau":-0.637499995572014,"inf":-13.5927399240422,"sup":10.2292803360045,"en_chile":false,"estado":"no informativo","nota":"El sintético no reproduce la trayectoria previa (error de ajuste de 2,4 pp). La DCI ya era obligatoria desde 2000-2002; la reforma de 2012 cambió la regla de farmacia.","anios_pre":8,"anios_post":6,"n_donantes":6,"rmspe_pre":2.39344809017308,"p_placebo":1},{"id":"OCDE","nombre":"Promedio OCDE","regimen":"varios","farmacia":null,"metodo":"Diferencias en diferencias escalonado (pieza A)","tau":2.5584603848737,"inf":-1.79788312352637,"sup":6.91480389327378,"en_chile":false,"estado":"no concluyente","nota":"Promedio de los 5 países que adoptaron la DCI obligatoria. No se lee como causal: la prueba de tendencias previas rechaza (p = 0,011).","anios_pre":null,"anios_post":null,"n_donantes":null,"rmspe_pre":null,"p_placebo":null}],"matriz":[{"id":"CHL_HOY","etiqueta":"Chile hoy","receta":"A1","farmacia":"B1","tipo":"chile","fuente":"CHL2014","texto":"Desde la Ley 20.724 de 2014 se receta por marca con la DCI como información, y el paciente puede pedir un bioequivalente."},{"id":"PROYECTO","etiqueta":"Proyecto (base)","receta":"A2","farmacia":"B1","tipo":"proyecto","fuente":null,"texto":"Texto aprobado por la Comisión de Salud del Senado (Boletín 17.355-11). Es el escenario base del estudio."},{"id":"ALT1","etiqueta":"Alternativo 1","receta":"A3","farmacia":"B1","tipo":"alternativo","fuente":null,"texto":"Receta exclusivamente por DCI, propuesta durante la discusión del proyecto. No hay un caso observado con esta combinación."},{"id":"FRA","etiqueta":"Francia 2015","receta":"A2","farmacia":"B2","tipo":"pais","fuente":"FRA","texto":"Code de la santé publique: DCI obligatoria desde 2015; el farmacéutico puede sustituir salvo indicación expresa del médico."},{"id":"ITA","etiqueta":"Italia 2013","receta":"A2","farmacia":"B3","tipo":"pais","fuente":"ITA","texto":"Decreto-ley 95/2012: principio activo obligatorio para pacientes nuevos; la farmacia entrega el más barato por defecto."},{"id":"PRT","etiqueta":"Portugal 2012","receta":"A2","farmacia":"B3","tipo":"pais","fuente":"PRT","texto":"Lei 11/2012: DCI obligatoria con marca opcional; la farmacia dispensa el de menor precio salvo que el paciente elija otro."},{"id":"EST","etiqueta":"Estonia 2010","receta":"A3","farmacia":"B3","tipo":"pais","fuente":"EST","texto":"Receta por principio activo obligatoria desde el 1 de abril de 2010; la marca solo con justificación."},{"id":"ESP","etiqueta":"España 2012","receta":"A3","farmacia":"B4","tipo":"pais","fuente":"ESP","texto":"Real Decreto-ley 9/2011: receta por principio activo en el sistema público y cambio obligatorio al de menor precio."},{"id":"SVK","etiqueta":"Eslovaquia 2012","receta":"A3","farmacia":"B4","tipo":"pais","fuente":"SVK","texto":"DCI obligatoria desde diciembre de 2011; sustitución obligatoria según la encuesta de la OMS de 2017."}],"chile2014":[{"anio":2007,"observado":60.3,"sintetico":60.8066284784655,"sint_inf":null,"sint_sup":null},{"anio":2008,"observado":60.5,"sintetico":60.6348436242001,"sint_inf":null,"sint_sup":null},{"anio":2009,"observado":60,"sintetico":60.8717429072668,"sint_inf":null,"sint_sup":null},{"anio":2010,"observado":63,"sintetico":62.1868019726976,"sint_inf":null,"sint_sup":null},{"anio":2011,"observado":63,"sintetico":62.5526677965712,"sint_inf":null,"sint_sup":null},{"anio":2012,"observado":63.8,"sintetico":63.5500839789251,"sint_inf":null,"sint_sup":null},{"anio":2013,"observado":63.9,"sintetico":63.8972312418737,"sint_inf":null,"sint_sup":null},{"anio":2014,"observado":65.1,"sintetico":64.1462492230318,"sint_inf":61.5253555922127,"sint_sup":67.1543384533335},{"anio":2015,"observado":64.4,"sintetico":65.0430778924065,"sint_inf":61.6682508361058,"sint_sup":69.215828383415},{"anio":2016,"observado":64.6,"sintetico":64.8331864622205,"sint_inf":60.9397734782742,"sint_sup":68.9130378009695},{"anio":2017,"observado":64.4,"sintetico":64.8769488382903,"sint_inf":61.0099922299203,"sint_sup":69.0556591559062},{"anio":2018,"observado":63.2,"sintetico":65.619460276026,"sint_inf":62.2862063966911,"sint_sup":70.6154840303906},{"anio":2019,"observado":64,"sintetico":66.5563978547666,"sint_inf":62.2601020338768,"sint_sup":72.1064415959103}],"chile_resumen":{"efecto":-0.895886757790305,"inf":-5.22679823665419,"sup":2.66838657215318,"placebo":0.941654777337774,"rmspe_pre":0.528968501626941,"donantes":"Dinamarca, Finlandia, Países Bajos, Noruega, Eslovenia, Suecia"},"clases":[{"atc1":"A","nombre":"Digestivo y metabolismo","peso":0.202294605494326,"expo":0.716216216216216,"participacion":0.225136124934377},{"atc1":"N","nombre":"Sistema nervioso","peso":0.151668819162407,"expo":0.872751499000666,"participacion":0.205685484477832},{"atc1":"J","nombre":"Antiinfecciosos","peso":0.119865441621181,"expo":0.848837209302326,"participacion":0.158101188152453},{"atc1":"R","nombre":"Respiratorio","peso":0.0942766878612423,"expo":0.660377358490566,"participacion":0.0967415911731321},{"atc1":"C","nombre":"Cardiovascular","peso":0.0626985606895221,"expo":0.860869565217391,"participacion":0.0838709689824925},{"atc1":"G","nombre":"Genitourinario y hormonas sexuales","peso":0.0669971615062106,"expo":0.756281407035176,"participacion":0.0787329568285066},{"atc1":"M","nombre":"Musculoesquelético","peso":0.047306953513914,"expo":0.888157894736842,"participacion":0.0652877792974334},{"atc1":"B","nombre":"Sangre","peso":0.0544708506166133,"expo":0.652567975830816,"participacion":0.0552340195971645},{"atc1":"H","nombre":"Hormonas sistémicas","peso":0.0236431113016337,"expo":0.849514563106796,"participacion":0.0312098865566087}],"referencia":[{"escenario":"Base (A2 + B1)","fuente":"Chile 2014 (pieza C)","dS_pp":-0.895886757790305,"ventas_originales":24.0496608476738,"gasto_hogares":12.0248304238369},{"escenario":"Base (A2 + B1)","fuente":"Francia 2015 (pieza B)","dS_pp":-1.04961962315241,"ventas_originales":28.2030328710908,"gasto_hogares":14.1015164355454},{"escenario":"Alternativo 1 (A3 + B1)","fuente":"Chile 2014 (pieza C)","dS_pp":-0.895886757790305,"ventas_originales":24.0496608476738,"gasto_hogares":12.0248304238369},{"escenario":"Alternativo 1 (A3 + B1)","fuente":"Francia 2015 (pieza B)","dS_pp":-1.34265905707885,"ventas_originales":36.1416901084468,"gasto_hogares":18.0708450542234},{"escenario":"Alternativo 2 (sustitución obligatoria)","fuente":"España 2012 (pieza B)","dS_pp":4.55608685555663,"ventas_originales":-118.36404419031,"gasto_hogares":-59.1820220951548},{"escenario":"Alternativo 2 (sustitución obligatoria)","fuente":"Promedio OCDE (pieza A, no concluyente)","dS_pp":2.00006860331617,"ventas_originales":-52.7576141363391,"gasto_hogares":-26.3788070681696}]}</script>
+<script>
+(function () {
+  "use strict";
+  const D = JSON.parse(document.getElementById("datos").textContent);
+  const P = D.parametros;
+  const $ = (id) => document.getElementById(id);
+  const fmt = (x, d) => new Intl.NumberFormat("es-CL", { minimumFractionDigits: d, maximumFractionDigits: d }).format(x).replace("-", "−");
+  const n1 = (x) => fmt(x, 1);
+  const sg = (x, d = 1) => (x > 0.00001 ? "+" : "") + fmt(x, d);
+  const mm = (x) => fmt(Math.abs(x), Math.abs(x) >= 10 ? 0 : 1);
+  const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const F = Object.fromEntries(D.fuentes.map((f) => [f.id, f]));
+
+  // ---- Cifras de cabecera ----
+  const esp = F.ESP, chl = F.CHL2014;
+  $("cifras").innerHTML = [
+    ["$" + fmt(P.T_mm / 1000, 1) + " billones", "ventas de medicamentos en farmacias privadas, 2025 (estimación)"],
+    [sg(chl.tau) + " pp", "efecto de la Ley 20.724 de 2014 en la participación de genéricos (valor)"],
+    [sg(esp.tau * P.E_bar) + " pp", "proyección con sustitución obligatoria, referencia España"],
+  ].map(([n, t]) => `<div class="cifra"><span class="n">${n}</span><span class="t">${t}</span></div>`).join("");
+
+  // ---- Detalle de un caso ----
+  const TXT_REGIMEN = {
+    A0: "receta por marca", A1: "marca con la DCI como información", A2: "DCI obligatoria con marca opcional", A3: "DCI obligatoria; marca solo con justificación",
+    B0: "sin cambio en la farmacia", B1: "cambio a pedido del paciente", B2: "el farmacéutico puede sustituir", B3: "la farmacia entrega el más barato por defecto", B4: "cambio obligatorio al más barato",
+  };
+  function detalleFuente(f) {
+    const est = f.estado === "informativo" ? "" : `<span class="etiqueta alerta">${esc(f.estado)}</span>`;
+    const meta = [];
+    if (f.anios_pre != null) meta.push(`${f.anios_pre} años previos y ${f.anios_post} posteriores`);
+    if (f.n_donantes != null) meta.push(`${f.n_donantes} países donantes`);
+    if (f.rmspe_pre != null) meta.push(`error de ajuste previo: ${n1(f.rmspe_pre)} pp`);
+    if (f.p_placebo != null) meta.push(`p placebo: ${fmt(f.p_placebo, 2)}`);
+    return `<div><span class="etiqueta">${esc(f.metodo)}</span> ${est}</div>
+      <p class="efecto">${sg(f.tau)} pp <span class="muted" style="font-size:1rem">(${n1(f.inf)} a ${n1(f.sup)})</span></p>
+      <p class="texto">${esc(f.nota)}</p>
+      ${meta.length ? `<p class="fila-meta">${meta.map(esc).join("<span aria-hidden='true'>·</span>")}</p>` : ""}`;
+  }
+
+  // ---- Matriz de dos ejes ----
+  const FILAS = [["A3", "Solo DCI", "marca solo con justificación"], ["A2", "DCI obligatoria", "marca opcional"], ["A1", "Marca + DCI", "la DCI como información"], ["A0", "Solo marca", "sin exigencia de DCI"]];
+  const COLS = [["B0", "Sin cambio"], ["B1", "A pedido del paciente"], ["B2", "El farmacéutico puede sustituir"], ["B3", "El más barato por defecto"], ["B4", "Cambio obligatorio al más barato"]];
+  const DESTINO = { CHL_HOY: ["base", "CHL2014"], PROYECTO: ["base", "CHL2014"], ALT1: ["alt1", "CHL2014"], FRA: ["base", "FRA"], ESP: ["alt2", "ESP"] };
+  let html = `<div class="esquina">Receta ↓ · Farmacia →</div>`;
+  COLS.forEach(([c, t]) => { html += `<div class="col${c >= "B3" ? " sust" : ""}"><span class="cod">${c}</span><span>${t}</span></div>`; });
+  FILAS.forEach(([a, t, s]) => {
+    html += `<div class="fil"><span class="cod">${a}</span><span>${t}</span><span class="muted" style="font-size:.76rem">${s}</span></div>`;
+    COLS.forEach(([c]) => {
+      const items = D.matriz.filter((m) => m.receta === a && m.farmacia === c);
+      html += `<div class="celda${c >= "B3" ? " sust" : ""}">${items.map((m) => `<button type="button" class="chip ${m.tipo}" data-id="${m.id}" aria-pressed="false">${esc(m.etiqueta)}</button>`).join("")}</div>`;
+    });
+  });
+  $("matriz").innerHTML = html;
+  function mostrarCaso(id) {
+    const m = D.matriz.find((x) => x.id === id);
+    document.querySelectorAll("#matriz .chip").forEach((b) => b.setAttribute("aria-pressed", b.dataset.id === id ? "true" : "false"));
+    const reg = `${m.receta} + ${m.farmacia}: ${TXT_REGIMEN[m.receta]}; ${TXT_REGIMEN[m.farmacia]}.`;
+    let cuerpo = `<h3>${esc(m.etiqueta)}</h3><p class="muted">${esc(reg)}</p><p class="texto">${esc(m.texto)}</p>`;
+    if (m.fuente) cuerpo += detalleFuente(F[m.fuente]);
+    if (DESTINO[id]) cuerpo += `<button type="button" class="boton" data-ir="${id}">Ver en la calculadora</button>`;
+    $("detalle-matriz").innerHTML = cuerpo;
+    const b = $("detalle-matriz").querySelector("[data-ir]");
+    if (b) b.addEventListener("click", () => { const [e, f] = DESTINO[id]; fijarEscenario(e, f); $("calculadora").scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" }); });
+  }
+  $("matriz").addEventListener("click", (e) => { const b = e.target.closest(".chip"); if (b) mostrarCaso(b.dataset.id); });
+
+  // ---- Evidencia ----
+  const ORDEN = ["CHL2014", "FRA", "EST", "ESP", "ITA", "SVK", "PRT", "OCDE"];
+  const lo = Math.floor(Math.min(...ORDEN.map((k) => F[k].inf)) - 1), hi = Math.ceil(Math.max(...ORDEN.map((k) => F[k].sup)) + 1);
+  const pos = (x) => ((x - lo) / (hi - lo)) * 100;
+  let ev = "";
+  ORDEN.forEach((k) => {
+    const f = F[k];
+    const cls = f.estado === "informativo" ? (f.farmacia >= "B3" ? "sust" : "") : "no";
+    ev += `<button type="button" class="ev-fila" data-id="${k}" aria-pressed="false">
+      <span class="nom">${esc(f.nombre)}<small>${esc(f.regimen)}${f.estado !== "informativo" ? " · " + esc(f.estado) : ""}</small></span>
+      <span class="pista" aria-hidden="true"><span class="cero" style="left:${pos(0)}%"></span><span class="int" style="left:${pos(f.inf)}%;width:${pos(f.sup) - pos(f.inf)}%"></span><span class="pt ${cls}" style="left:${pos(f.tau)}%"></span></span>
+      <span class="val">${sg(f.tau)} pp <span class="muted">(${n1(f.inf)} a ${n1(f.sup)})</span></span></button>`;
+  });
+  const ticks = [];
+  for (let t = Math.ceil(lo / 5) * 5; t <= hi; t += 5) ticks.push(t);
+  ev += `<div class="ev-eje" aria-hidden="true"><span></span><div class="ticks">${ticks.map((t) => `<span style="left:${pos(t)}%">${fmt(t, 0)}</span>`).join("")}<span class="tit">Efecto en la participación de genéricos en valor (pp)</span></div><span></span></div>`;
+  $("ev").innerHTML = ev;
+  function mostrarEvidencia(id) {
+    document.querySelectorAll("#ev .ev-fila").forEach((b) => b.setAttribute("aria-pressed", b.dataset.id === id ? "true" : "false"));
+    $("detalle-ev").innerHTML = `<h3>${esc(F[id].nombre)} <span class="muted" style="font-family:var(--sans);font-size:.95rem;font-weight:400">${esc(F[id].regimen)}</span></h3>` + detalleFuente(F[id]);
+  }
+  $("ev").addEventListener("click", (e) => { const b = e.target.closest(".ev-fila"); if (b) mostrarEvidencia(b.dataset.id); });
+
+  // ---- Gráfico de Chile 2014 ----
+  function dibujarChile() {
+    const cont = $("g-chile"), S = D.chile2014;
+    const w = Math.max(300, cont.clientWidth), h = w < 520 ? 250 : 300, ml = 40, mr = 12, mt = 14, mb = 28;
+    const anios = S.map((s) => s.anio), vals = S.flatMap((s) => [s.observado, s.sintetico, s.sint_inf, s.sint_sup]).filter((v) => v != null);
+    const x0 = Math.min(...anios), x1 = Math.max(...anios), y0 = Math.floor(Math.min(...vals)), y1 = Math.ceil(Math.max(...vals));
+    const X = (a) => ml + ((a - x0) / (x1 - x0)) * (w - ml - mr), Y = (v) => mt + (1 - (v - y0) / (y1 - y0)) * (h - mt - mb);
+    const post = S.filter((s) => s.sint_inf != null);
+    const banda = post.map((s) => `${X(s.anio)},${Y(s.sint_sup)}`).concat(post.slice().reverse().map((s) => `${X(s.anio)},${Y(s.sint_inf)}`)).join(" ");
+    const linea = (k) => S.map((s, i) => `${i ? "L" : "M"}${X(s.anio)},${Y(s[k])}`).join("");
+    let yt = ""; for (let v = y0; v <= y1; v += 2) yt += `<line x1="${ml}" x2="${w - mr}" y1="${Y(v)}" y2="${Y(v)}"/><text x="${ml - 8}" y="${Y(v) + 4}" text-anchor="end">${v}</text>`;
+    let xt = ""; for (let a = x0; a <= x1; a += (w < 520 ? 3 : 2)) xt += `<text x="${X(a)}" y="${h - 8}" text-anchor="middle">${a}</text>`;
+    const pts = (k, c) => S.map((s) => `<circle class="${c}" cx="${X(s.anio)}" cy="${Y(s[k])}" r="${w < 520 ? 3 : 4}"/>`).join("");
+    const xl = X(2013.5);
+    cont.innerHTML = `<svg viewBox="0 0 ${w} ${h}" width="${w}" height="${h}" aria-hidden="true">
+      <g class="eje">${yt}${xt}</g><polygon class="banda" points="${banda}"/>
+      <line class="ley" x1="${xl}" x2="${xl}" y1="${mt}" y2="${h - mb}"/><text class="ley-t" x="${xl + 6}" y="${mt + 12}">Ley 20.724</text>
+      <path class="l-sin" d="${linea("sintetico")}"/><path class="l-obs" d="${linea("observado")}"/>${pts("sintetico", "p-sin")}${pts("observado", "p-obs")}</svg>`;
+  }
+  const C = D.chile_resumen;
+  $("datos-chile").innerHTML = [
+    [sg(C.efecto) + " pp", "efecto promedio 2014-2019"],
+    [`${n1(C.inf)} a ${n1(C.sup)}`, "intervalo de predicción (pp)"],
+    [sg(C.placebo) + " pp", "placebo con fecha falsa en 2011: el método no inventa efectos"],
+    [n1(C.rmspe_pre) + " pp", `error medio de ajuste 2007-2013 · donantes: ${esc(C.donantes)}`],
+  ].map(([n, t]) => `<div><span class="n">${n}</span><span class="t">${t}</span></div>`).join("");
+  dibujarChile();
+  if ("ResizeObserver" in window) new ResizeObserver(() => dibujarChile()).observe($("g-chile"));
+
+  // ---- Calculadora ----
+  const ESC = {
+    base: { nombre: "Escenario base", desc: "Texto de la Comisión de Salud: DCI obligatoria con marca opcional; el cambio a un bioequivalente sigue a pedido del paciente.", fuentes: ["CHL2014", "FRA"], completa: false },
+    alt1: { nombre: "Solo DCI", desc: "Receta exclusivamente por DCI, con la misma regla en la farmacia. No hay un caso observado con esta combinación: se usan las fuentes del base sin descontar por exposición.", fuentes: ["CHL2014", "FRA"], completa: true },
+    alt2: { nombre: "Sustitución obligatoria", desc: "La farmacia debe cambiar al bioequivalente más barato.", fuentes: ["ESP", "OCDE"], completa: false },
+    propio: { nombre: "Supuesto propio", desc: "Elige directamente el cambio en la participación de genéricos.", fuentes: [], completa: false },
+  };
+  const PUNTOS = { central: "Central", sup: "Máximo del intervalo", inf: "Mínimo del intervalo" };
+  const INICIAL = { esc: "base", fuente: "CHL2014", punto: "central", propio: 2, r: P.r, E: P.E_bar, m: P.margen, siniva: false };
+  let st = Object.assign({}, INICIAL);
+
+  function radios(cont, name, opciones, actual) {
+    $(cont).innerHTML = opciones.map(([v, t]) => `<label><input type="radio" name="${name}" id="${name}-${v}" value="${v}"${v === actual ? " checked" : ""}><span>${esc(t)}</span></label>`).join("");
+  }
+  function pintarControles() {
+    radios("seg-esc", "esc", Object.entries(ESC).map(([k, e]) => [k, e.nombre]), st.esc);
+    $("desc-esc").textContent = ESC[st.esc].desc;
+    const propio = st.esc === "propio";
+    $("fs-fuente").hidden = propio; $("fs-punto").hidden = propio; $("c-propio").hidden = !propio;
+    if (!propio) {
+      radios("seg-fuente", "fuente", ESC[st.esc].fuentes.map((k) => [k, F[k].nombre]), st.fuente);
+      radios("seg-punto", "punto", Object.entries(PUNTOS), st.punto);
+    }
+    $("propio").value = st.propio; $("razon").value = st.r; $("expo").value = st.E; $("margen").value = st.m; $("siniva").checked = st.siniva;
+  }
+  function fijarEscenario(e, f) {
+    st.esc = e;
+    if (e !== "propio") st.fuente = f && ESC[e].fuentes.includes(f) ? f : ESC[e].fuentes[0];
+    pintarControles(); calcular();
+  }
+
+  // Misma fórmula que scripts/11_traslado_chile.R
+  function montos(dSpp, T, s, r, m, iva) {
+    const dS = dSpp / 100, s1 = s + dS;
+    const V = (dS * T) / (1 / r + s1 * (1 - 1 / r));
+    const ahorro = V * (1 - 1 / r), neto = ahorro / (1 + iva);
+    return { V, gen: V / r, ahorro, iva: (ahorro * iva) / (1 + iva), farm: neto * m, labOrig: (V / (1 + iva)) * (1 - m), labGen: (V / r / (1 + iva)) * (1 - m) };
+  }
+
+  function calcular() {
+    const T = P.T_mm * (st.siniva ? 1 + P.iva : 1);
+    let dS, lo2 = null, hi2 = null, f = null, factor = 1;
+    if (st.esc === "propio") { dS = st.propio; }
+    else {
+      f = F[st.fuente];
+      factor = f.en_chile || ESC[st.esc].completa ? 1 : st.E;
+      const base = { central: f.tau, sup: f.sup, inf: f.inf }[st.punto];
+      dS = base * factor; lo2 = f.inf * factor; hi2 = f.sup * factor;
+    }
+    const x = montos(dS, T, P.s0, st.r, st.m, P.iva);
+    $("o-propio").textContent = sg(st.propio) + " pp";
+    $("o-razon").textContent = fmt(st.r, 2) + " veces";
+    $("o-expo").textContent = fmt(st.E * 100, 0) + "%";
+    $("o-margen").textContent = fmt(st.m * 100, 0) + "%";
+    const expoAplica = st.esc !== "propio" && !f.en_chile && !ESC[st.esc].completa;
+    $("expo").disabled = !expoAplica;
+    $("ayuda-expo").textContent = expoAplica ? "Parte del mercado con alternativas bioequivalentes. Descuenta los efectos medidos fuera de Chile." :
+      (st.esc === "propio" ? "No se usa con un supuesto propio." : f.en_chile ? "No se usa: el efecto de Chile 2014 ya se midió en el mercado chileno." : "No se usa: este escenario supone exposición completa.");
+
+    // Frase
+    let frase;
+    if (st.esc === "propio") frase = `Con un cambio de ${sg(dS)} pp en la participación de genéricos en valor:`;
+    else frase = `${ESC[st.esc].nombre}, con la referencia ${f.nombre} (${PUNTOS[st.punto].toLowerCase()}): la participación de genéricos en valor cambia ${sg(dS)} pp. Intervalo trasladado: ${n1(lo2)} a ${n1(hi2)} pp.`;
+    $("frase").textContent = frase;
+    const avisos = [];
+    if (f && f.estado !== "informativo") avisos.push(`${f.nombre}, ${f.estado}. ${f.nota}`);
+    if (st.esc !== "propio" && lo2 < 0 && hi2 > 0 && st.punto === "central") avisos.push("El intervalo incluye el cero: el efecto central no se distingue de cero.");
+    if (dS < 0) avisos.push("Con un cambio negativo los montos se invierten: los originales ganan ventas y los hogares gastan más.");
+    $("aviso").hidden = !avisos.length; $("aviso").textContent = avisos.join(" ");
+
+    // Tiles
+    const orig = (1 - P.s0) * T, pierden = x.V >= 0;
+    $("tiles").innerHTML = [
+      ["Cambio en genéricos", sg(dS) + " pp", "participación en el valor vendido en farmacias"],
+      ["Ventas de los originales", "$" + mm(x.V), `${pierden ? "menos" : "más"} al año · ${n1(Math.abs(100 * x.V / orig))}% de sus ventas`],
+      ["Gasto de los hogares", "$" + mm(x.ahorro), `${x.ahorro >= 0 ? "de ahorro" : "de gasto adicional"} al año · ${n1(Math.abs(100 * x.ahorro / T))}% del gasto`],
+    ].map(([k, n, t]) => `<div class="tile"><span class="k">${k}</span><span class="n">${n}</span><span class="t">${t}</span></div>`).join("");
+
+    // Actores (positivo = ganan)
+    const act = [["Laboratorios de originales", -x.labOrig], ["Farmacias (margen bruto)", -x.farm], ["Fisco (IVA)", -x.iva], ["Laboratorios de genéricos", x.labGen], ["Hogares (menor gasto)", x.ahorro]];
+    const maxA = Math.max(1e-9, ...act.map((a) => Math.abs(a[1])));
+    $("act").innerHTML = act.map(([t, v]) => {
+      const w = (Math.abs(v) / maxA) * 48;
+      const lado = v >= 0 ? `left:50%;width:${w}%` : `left:${50 - w}%;width:${w}%`;
+      return `<div class="act-fila"><span>${t}</span><span class="act-pista" aria-hidden="true"><span class="act-barra ${v >= 0 ? "gana" : "pierde"}" style="${lado}"></span></span><span class="v">${v >= 0 ? "+" : "−"}${mm(v)}</span></div>`;
+    }).join("");
+
+    // Clases ATC
+    $("t-cls").textContent = pierden ? "Dónde se concentra lo que pierden los originales" : "Dónde se concentra lo que ganan los originales";
+    const maxC = Math.max(...D.clases.map((c) => c.participacion));
+    $("cls").innerHTML = D.clases.map((c) => `<div class="cls-fila"><span>${c.atc1} ${esc(c.nombre)}</span><span class="cls-pista" aria-hidden="true"><span class="cls-barra" style="display:block;width:${(100 * c.participacion) / maxC}%"></span></span><span class="v">$${mm(x.V * c.participacion)}</span></div>`).join("");
+
+    $("nota-calc").textContent = `Mercado de farmacias privadas considerado: $${fmt(T, 0)} mil millones (2025). Supuestos: cambian las cajas, no los precios; el total de ventas y volumen se mantiene; margen de farmacia igual para originales y genéricos; IVA de 19%. El reparto por clase usa el peso de cada clase en las ventas y su exposición.`;
+  }
+
+  $("controles").addEventListener("change", (e) => {
+    const t = e.target;
+    if (t.name === "esc") fijarEscenario(t.value);
+    else if (t.name === "fuente") { st.fuente = t.value; calcular(); }
+    else if (t.name === "punto") { st.punto = t.value; calcular(); }
+    else if (t.id === "siniva") { st.siniva = t.checked; calcular(); }
+  });
+  $("controles").addEventListener("input", (e) => {
+    const t = e.target, v = parseFloat(t.value);
+    if (t.id === "propio") st.propio = v; else if (t.id === "razon") st.r = v; else if (t.id === "expo") st.E = v; else if (t.id === "margen") st.m = v; else return;
+    calcular();
+  });
+  $("controles").addEventListener("submit", (e) => e.preventDefault());
+  $("reset").addEventListener("click", () => { st = Object.assign({}, INICIAL); pintarControles(); calcular(); });
+
+  $("sup-mercado").textContent = `Participación de las farmacias en 2018 según la FNE (${fmt(100 * P.part_farmacias, 1)}%) aplicada a las ventas OCDE 2025. Si la OCDE no incluyera IVA, los montos suben 19%.`;
+  $("pie").textContent = `Todas las cifras propias salen del código del proyecto en R (scripts 08 a 13), generado el ${D.generado}. Estimación: Callaway y Sant'Anna (did), control sintético con intervalos de predicción (scpi).`;
+
+  mostrarCaso("PROYECTO");
+  mostrarEvidencia("CHL2014");
+  pintarControles();
+  calcular();
+})();
+</script>

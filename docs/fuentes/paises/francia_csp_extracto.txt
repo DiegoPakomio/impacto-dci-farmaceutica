@@ -1,0 +1,13 @@
+Francia, Code de la santé publique. Extracto de los artículos L5121-1-2 y L5125-23.
+Fuente: Légifrance (consultado el 2026-09-24).
+
+Article L5121-1-2 (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000031930429)
+Versión en vigor desde el 01-09-2026, modificada por la LOI n°2025-1403 du 30 décembre 2025, art. 87. La obligación de prescribir en DCI rige desde el 1 de enero de 2015 (ley del 29 de diciembre de 2011), según De Bruyne et al. (2019).
+"La prescription d'une spécialité pharmaceutique mentionne ses principes actifs, désignés par leur dénomination commune internationale recommandée par l'Organisation mondiale de la santé ou, à défaut, leur dénomination dans la pharmacopée. En l'absence de telles dénominations, elle mentionne leur dénomination commune usuelle. Elle peut également mentionner le nom de fantaisie de la spécialité."
+[Segundo párrafo: excepción para ciertos medicamentos (6° y 18° del art. L. 5121-1 y terapias avanzadas del reglamento (CE) n° 1394/2007), que llevan además el nombre de marca.]
+
+Article L5125-23 (https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051285174)
+Versión en vigor desde el 28-02-2025 (LOI n°2025-199 du 28 février 2025, art. 75). Extractos:
+"Par dérogation au I, il peut délivrer par substitution à la spécialité prescrite une spécialité du même groupe générique ou du même groupe hybride, à condition que le prescripteur n'ait pas exclu cette possibilité par une mention expresse et justifiée portée sur l'ordonnance."
+"Lorsque le pharmacien délivre par substitution à la spécialité prescrite une spécialité du même groupe générique ou du même groupe hybride, il doit inscrire le nom de la spécialité qu'il a délivrée."
+La sustitución se hace respetando el artículo L. 162-16 del Code de la sécurité sociale (condiciones de costo para el seguro de salud).

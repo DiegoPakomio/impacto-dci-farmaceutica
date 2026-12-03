@@ -1,0 +1,31 @@
+pais_cod,pais,rol,cohorte,fecha_vigencia,inn_2011_vogler,inn_2017_oms,inn_reciente_vanderstichele,serie_valor,motivo,fuente
+EST,Estonia,tratado,2010,2010-03-08,obligatoria,obligatoria,obligatoria,COMMUNITY 2006-2025,Receta por principio activo obligatoria; marca solo con justificación (desde 01-04-2010),Riigi Teataja RTL 2010 10 180 (reglamento RTL 2005 23 315 §5-6)
+ESP,España,tratado,2012,2011-11-01,indicativa,obligatoria salvo no sustituibles,permitida,TPP 2000-2025,RDL 9/2011 art. 85: prescripción por principio activo en el SNS; vigente con el nomenclátor de precios menores (noviembre 2011); primer año completo 2012,BOE-A-2011-14021 (disposición final cuarta); RDLeg 1/2015 art. 87 y 89
+SVK,Eslovaquia,tratado,2012,2011-12-01,obligatoria (desde diciembre 2011),obligatoria para reembolsados de la lista,sin dato,COMMUNITY 2000-2024,DCI obligatoria desde diciembre 2011 (antes indicativa); norma primaria [POR VERIFICAR],Vogler 2012 tabla 3 nota 5; OMS 2018 tabla 4.8
+ITA,Italia,tratado,2013,2012-08-15,indicativa,obligatoria,permitida (poco usada),COMMUNITY 2004-2025,DL 95/2012 art. 15 c. 11-bis (convertido por L. 135/2012): principio activo obligatorio para pacientes nuevos; primer año completo 2013,Nota AIFA; Dhingra et al. 2026
+FRA,Francia,tratado,2015,2015-01-01,indicativa,obligatoria,sin dato,COMMUNITY 2010-2024,Code de la santé publique L5121-1-2: DCI obligatoria desde el 01-01-2015,Légifrance; De Bruyne et al. 2019
+PRT,Portugal,excluido,,2000-08-08,obligatoria,obligatoria,obligatoria,TPP 2000-2025,DCI obligatoria con marca opcional desde Lei 14/2000 (moléculas con genérico) y DL 271/2002 (todo lo reembolsado): tratado desde el inicio de la serie; la Lei 11/2012 cambia la regla de farmacia (el más barato por defecto) y restringe la marca: se usa solo en escenarios alternativos,INFARMED Lei 14/2000 compilada; Lei 11/2012
+GRC,Grecia,excluido,,2012,no permitida,obligatoria,obligatoria,TPP 2012-2025,Adopción en 2012 pero la serie parte en 2012: sin años previos,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+LVA,Letonia,excluido,,2020-04-01,indicativa,obligatoria para pacientes nuevos,sin dato,COMMUNITY 2014-2025,En 2017 ya era obligatoria para pacientes nuevos (fecha de inicio desconocida); la regla de 2020 intensifica y no marca una adopción limpia; solo robustez con cohorte 2020,OMS 2018 tabla 4.8; Gavrilova et al. 2022
+AUS,Australia,excluido,,2021-02-01,,,,TPP 2000-2007 y 2023-2025,Principio activo obligatorio en recetas PBS desde 01-02-2021; la serie no tiene datos 2008-2022,PBS Active Ingredient Prescribing; RACGP newsGP
+ROU,Rumania,excluido,,,obligatoria,obligatoria para reembolsados,sin dato,TPP 2023-2024,Solo 2 años de datos,Vogler 2012; OMS 2018
+PER,Perú,excluido,,,,,,COMMUNITY 2024,Solo 1 año de datos,
+CHL,Chile,excluido,,,,,,COMMUNITY 2000-2025,Es el país objetivo; se usa en la pieza C,
+CAN,Canadá,excluido,,,,,,_T 2006-2022 con cambios de mercado,Norma no verificada; series fragmentadas,
+JPN,Japón,excluido,,,,,,_T 2005-2024,Norma no verificada; políticas intensas de promoción de genéricos (metas nacionales) contaminan el control,
+NZL,Nueva Zelanda,excluido,,,,,,TPP 2016-2025,Norma no verificada; serie corta,
+AUT,Austria,control,,,no permitida,no permitida,solo marca,TPP 2010-2024,Sin DCI obligatoria en 2011 ni 2017 ni recientemente,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+BEL,Bélgica,control,,,indicativa,indicativa,permitida,COMMUNITY 2002-2024,Sin DCI obligatoria,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+CZE,Chequia,control,,,indicativa,indicativa,sin dato,_T 2010-2024,Sin DCI obligatoria en 2011 ni 2017,Vogler 2012; OMS 2018
+DEU,Alemania,control,,,indicativa,indicativa,permitida,TPP 2000-2024,Sin DCI obligatoria; sustitución obligatoria estable,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+DNK,Dinamarca,control,,,no permitida,no permitida,sin dato,COMMUNITY 2007-2024,Sin DCI obligatoria; sustitución obligatoria estable,Vogler 2012; OMS 2018
+FIN,Finlandia,control,,,indicativa,indicativa,sin dato (sustitución obligatoria),COMMUNITY 2007-2021,Sin DCI obligatoria; sustitución obligatoria desde 2003 (antes de la serie),Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+GBR,Reino Unido,control,,,indicativa,indicativa,sin dato,TPP 2000-2017,Sin DCI obligatoria; la serie comunitaria empieza en 2019 y no se empalma,Vogler 2012; OMS 2018
+IRL,Irlanda,control,,,indicativa,indicativa,sin dato,TPP 2008-2024,Sin DCI obligatoria; sustitución pasa de no permitida (2011) a permitida (2017): control con cambio de régimen de farmacia,Vogler 2012; OMS 2018
+LUX,Luxemburgo,control,,,indicativa,indicativa,sin dato,TPP 2008-2025,Sin DCI obligatoria,Vogler 2012; OMS 2018
+NLD,Países Bajos,control,,,indicativa,indicativa,permitida,TPP 2000-2024,Sin DCI obligatoria,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+NOR,Noruega,control,,,indicativa,indicativa,permitida,_T 2000-2025,Sin DCI obligatoria,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+SVN,Eslovenia,control,,,indicativa,indicativa,sin dato,COMMUNITY 2006-2023,Sin DCI obligatoria,Vogler 2012; OMS 2018
+SWE,Suecia,control,,,no permitida,no permitida,sin dato (sustitución obligatoria),COMMUNITY 2000-2025,Sin DCI obligatoria; sustitución obligatoria desde 2002,Vogler 2012; OMS 2018; Vander Stichele et al. 2026
+CHE,Suiza,control,,,,indicativa,sin dato,COMMUNITY 2000-2025,Sin DCI obligatoria en 2017; no está en Vogler 2012,OMS 2018
+TUR,Turquía,control,,,,indicativa,sin dato,COMMUNITY 2008-2024,Sin DCI obligatoria en 2017; no está en Vogler 2012,OMS 2018

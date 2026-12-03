@@ -1,0 +1,55 @@
+# R
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+.httr-oauth
+
+# renv
+renv/library/
+renv/local/
+renv/cellar/
+renv/lock/
+renv/python/
+renv/sandbox/
+
+# Datos crudos: no se versionan (peso y restricciones de uso); su origen va en data/README.md
+data/raw/**
+!data/raw/.gitkeep
+
+# Datos procesados pesados
+data/processed/*.rds
+data/processed/*.parquet
+
+# PDF de papers: derechos de autor
+literatura/pdfs/**
+!literatura/pdfs/.gitkeep
+
+# Outputs generados por los scripts
+output/figuras/*
+output/tablas/*
+!output/figuras/.gitkeep
+!output/tablas/.gitkeep
+
+# LaTeX / Quarto
+*.aux
+*.log
+*.bbl
+*.blg
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.nav
+*.snm
+.quarto/
+
+# Notas personales: no se publican
+paper/
+
+# Sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
